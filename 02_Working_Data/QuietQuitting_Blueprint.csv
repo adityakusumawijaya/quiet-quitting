@@ -8,7 +8,7 @@ No. Item,Dimensi,Indikator perilaku,Bunyi item
 7,Pelepasan Keterikatan Psikologis,Menarik Diri dari Sosial,Saya membatasi percakapan non-formal dengan atasan dan rekan kerja.
 8,Pembatasan Peran dan Kontribusi Ekstra,Mempertahankan Pekerjaan Sesuai Standar,Saya menyelesaikan pekerjaan secukupnya tanpa berusaha membuat hasilnya lebih baik dari standar yang diminta.
 9,Pelepasan Keterikatan Psikologis,Mengurangi Rasa Memiliki terhadap Pekerjaan,Saya tidak lagi merasa memiliki ikatan emosional dengan pekerjaan saya.
-10,Persepsi Ketidaksepadanan Usaha dan Imbalan,Mengevaluasi Keuntungan dan Kerugian dari Usaha Ekstra,"Jika usaha tambahan tidak memberikan hasil atau benefit yang sebanding, motivasi saya untuk memberi lebih menurun."
+"10,Persepsi Ketidaksepadanan Usaha dan Imbalan,Mengevaluasi Keuntungan dan Kerugian dari Usaha Ekstra,""Jika usaha tambahan tidak memberikan hasil atau benefit yang sebanding, motivasi saya untuk memberi lebih menurun."""
 11,Pembatasan Peran dan Kontribusi Ekstra,Pembatasan Tugas dan Peran Formal,Saya menganggap pekerjaan di luar kontrak kerja bukan bagian tanggung jawab saya.
 12,Pelepasan Keterikatan Psikologis,Mengikuti pola kerja rekan kerja yang membatasi usaha pada tugas dan tanggung jawab utama,Saya merasa cukup bekerja seperlunya ketika melihat rekan kerja saya melakukan hal yang sama.
 13,Pembatasan Peran dan Kontribusi Ekstra,Persepsi Tugas berdasarkan Legitimasi Atasan,Saya menyelesaikan pekerjaan sebatas tuntutan kontrak kerja sesuai dengan arahan atasan saya.
@@ -17,6 +17,6 @@ No. Item,Dimensi,Indikator perilaku,Bunyi item
 16,Pembatasan Peran dan Kontribusi Ekstra,Persepsi Tugas berdasarkan Legitimasi Atasan,Saya tidak mengambil pekerjaan tambahan di luar tanggung jawab formal saya ketika atasan saya tidak mewajibkannya.
 17,Pelepasan Keterikatan Psikologis,Mengikuti pola kerja rekan kerja yang membatasi usaha pada tugas dan tanggung jawab utama,Saya menjadi kurang tertarik untuk melakukan pekerjaan tambahan ketika rekan kerja saya juga menunjukkan hal yang sama.
 ,,,
-,Dimensi 1,"1, 4, 8, 11, 13, 16",
-,Dimensi 2,"2, 6, 7, 9, 12, 15, 17",
-,Dimensi 3,"3, 5, 10, 14",
+",Dimensi 1,""1, 4, 8, 11, 13, 16"","
+",Dimensi 2,""2, 6, 7, 9, 12, 15, 17"","
+",Dimensi 3,""3, 5, 10, 14"","
