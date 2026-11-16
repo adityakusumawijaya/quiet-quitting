@@ -1,0 +1,5 @@
+"Model","Estimator","ChiSq","df","p_value","ChiSq_df","CFI","TLI","RMSEA","RMSEA_90_Lower","RMSEA_90_Upper","SRMR","AIC","BIC"
+"M1: Unidimensional (Standard ML)","ML",342.394,119,0,2.88,0.911,0.899,0.081,0.071,0.091,0.047,13800.1,13924.3
+"M1: Unidimensional (Robust MLM)","MLM",274.727,119,0,2.31,0.934,0.925,0.068,0.058,0.077,0.047,13800.1,13924.3
+"M2: Three-Factor Correlated (Robust MLM)","MLM",255.153,116,0,2.2,0.941,0.931,0.065,0.055,0.075,0.046,13782.6,13917.7
+"M3: Second-Order CFA (Robust MLM)","MLM",256.462,117,0,2.19,0.941,0.931,0.065,0.055,0.074,0.046,13781.8,13913.3
