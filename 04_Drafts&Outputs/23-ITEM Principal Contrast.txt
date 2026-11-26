@@ -1,0 +1,1272 @@
+TABLE 23.0 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+    Unexplned variance in 5th contrast =          1.2   3.5%   7.1%
+ 
+       RAW RESIDUAL VARIANCE SCREE PLOT
+ 
+        VARIANCE COMPONENT SCREE PLOT
+       +--+--+--+--+--+--+--+--+--+--+--+
+   100%+  T                             +
+       |                                |
+  V 63%+                                +
+  A    |     M                          |
+  R 40%+        P     U                 +
+  I    |                                |
+  A 25%+                                +
+  N    |                                |
+  C 16%+                                +
+  E    |                                |
+    10%+                                +
+  L    |           I                    |
+  O  6%+                                +
+  G    |                 1  2           |
+  |  4%+                       3  4     +
+  S    |                             5  |
+  C  3%+                                +
+  A    |                                |
+  L  2%+                                +
+  E    |                                |
+  D  1%+                                +
+       |                                |
+   0.5%+                                +
+       +--+--+--+--+--+--+--+--+--+--+--+
+          TV MV PV IV UV U1 U2 U3 U4 U5
+         VARIANCE COMPONENTS
+ 
+TABLE 23.2 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+ 
+       RAW RESIDUAL CONTRAST 1 PLOT
+ 
+      -1                                0                                1
+      -+--------------------------------+--------------------------------+- COUNT
+   .6 +                   A             |                                 + 1
+      |                                 |                                 |
+C  .5 +                                 |B                                + 1
+O     |                             C   |                                 | 1
+N  .4 +                           D     |        E                        + 2
+T     |                                 |                                 |
+R  .3 +                                 |                                 +
+A     |                                 |                                 |
+S  .2 +                             F   | G                               + 2
+T     |                                 |  H                              | 1
+   .1 +                                 |                                 +
+1     |                                 |                                 |
+   .0 +---------------------------------|---------------------------------+
+L     |                                 |                                 |
+O -.1 +                               I |                       h         + 2
+A     |                                 |                                 |
+D -.2 +                             g   | f                               + 2
+I     |                                 |                                 |
+N -.3 +                                 |                     e           + 1
+G     |        c         d              |             b                   | 3
+  -.4 +                               a |                                 + 1
+      |                                 |                                 |
+      -+--------------------------------+--------------------------------+-
+      -1                                0                                1
+                                  ITEM MEASURE
+ COUNT:        1         11       1 3 2  121     1    1       1 1
+ 
+TABLE 23.3 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 1 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY LOADING)
+ 
+---------------------------------------------------- ---------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         | |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    | |LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------| |-------+-------------------+---------------|
+|  1   |   .59 |   -.435  .86  .88 |A   16 Item.16 | |  -.40 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  1   |   .52 |    .035  .76  .76 |B   17 Item.17 | |  -.37 |    .417 1.33 1.72 |b    7 Item.7  |
+|  1   |   .46 |   -.118  .80  .78 |C   15 Item.15 | |  -.37 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  1   |   .41 |   -.190  .85  .90 |D   11 Item.11 | |  -.36 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  1   |   .38 |    .265  .68  .67 |E   12 Item.12 | |  -.31 |    .660  .94  .94 |e    9 Item.9  |
+|  1   |   .20 |   -.109  .91  .89 |F   10 Item.10 | |  -.21 |    .050 1.09 1.18 |f    6 Item.6  |
+|  1   |   .20 |    .065  .70  .70 |G   13 Item.13 | |  -.20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  1   |   .14 |    .085  .93  .93 |H   14 Item.14 | |  -.10 |    .713  .95  .94 |h    8 Item.8  |
+|      |       |                   |               | |  -.09 |   -.053 1.40 1.47 |I    4 Item.4  |
+---------------------------------------------------- ---------------------------------------------
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  1   |   .59 |   -.435  .86  .88 |A   16 Item.16 |
+|  1   |   .52 |    .035  .76  .76 |B   17 Item.17 |
+|  1   |   .46 |   -.118  .80  .78 |C   15 Item.15 |
+|  1   |   .41 |   -.190  .85  .90 |D   11 Item.11 |
+|  1   |   .38 |    .265  .68  .67 |E   12 Item.12 |
+|  1   |   .20 |   -.109  .91  .89 |F   10 Item.10 |
+|  1   |   .20 |    .065  .70  .70 |G   13 Item.13 |
+|  1   |   .14 |    .085  .93  .93 |H   14 Item.14 |
+|      |-------+-------------------+---------------|
+|  1   |  -.40 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  1   |  -.37 |    .417 1.33 1.72 |b    7 Item.7  |
+|  1   |  -.37 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  1   |  -.36 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  1   |  -.31 |    .660  .94  .94 |e    9 Item.9  |
+|  1   |  -.21 |    .050 1.09 1.18 |f    6 Item.6  |
+|  1   |  -.20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  1   |  -.10 |    .713  .95  .94 |h    8 Item.8  |
+|  1   |  -.09 |   -.053 1.40 1.47 |I    4 Item.4  |
+----------------------------------------------------
+ 
+TABLE 23.4 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ ITEM CONTRAST 1 CONTRASTING RESPONSES BY PERSONS
+ 
+-----------------------------------
+|        PERSON FAVORS TOP        |
+| TOP 4 ITEMS    | BOTTOM 4 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    4    0    0 |    0    0    4 | 74   00074P
+|    4    0    0 |    0    2    2 | 258  00258P
+|    3    1    0 |    0    1    3 | 362  00362P
+|    3    1    0 |    0    1    3 | 400  00400P
+|    4    0    0 |    1    1    2 | 38   00038P
+|    3    1    0 |    0    2    2 | 101  00101P
+|    2    2    0 |    0    1    3 | 129  00129P
+|    3    1    0 |    0    2    2 | 132  00132P
+|    3    1    0 |    0    2    2 | 150  00150P
+|    3    0    1 |    0    1    3 | 196  00196P
+|    3    1    0 |    0    2    2 | 218  00218P
+|    3    0    1 |    0    1    3 | 241  00241P
+|    3    1    0 |    0    2    2 | 283  00283P
+|    4    0    0 |    1    1    2 | 300  00300P
+|    2    2    0 |    0    1    3 | 326  00326P
+|    2    2    0 |    0    1    3 | 331  00331P
+|    3    1    0 |    0    2    2 | 338  00338P
+|    3    1    0 |    0    2    2 | 370  00370P
+|    4    0    0 |    0    3    1 | 405  00405P
+-----------------------------------
+-----------------------------------
+|        PERSON FAVORS BOTTOM     |
+| TOP 4 ITEMS    | BOTTOM 4 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    0    0    4 |    4    0    0 | 340  00340P
+|    0    0    4 |    3    1    0 | 195  00195P
+|    0    0    4 |    3    1    0 | 267  00267P
+|    0    0    4 |    3    1    0 | 270  00270P
+|    0    2    2 |    4    0    0 | 120  00120P
+|    1    0    3 |    4    0    0 | 133  00133P
+|    1    0    3 |    4    0    0 | 145  00145P
+|    0    1    3 |    3    1    0 | 335  00335P
+|    0    2    2 |    3    1    0 | 104  00104P
+|    1    0    3 |    3    1    0 | 165  00165P
+|    1    0    3 |    3    1    0 | 170  00170P
+|    0    1    3 |    3    0    1 | 194  00194P
+|    0    2    2 |    3    1    0 | 201  00201P
+|    1    0    3 |    3    1    0 | 223  00223P
+|    0    2    2 |    3    1    0 | 235  00235P
+|    0    1    3 |    3    0    1 | 239  00239P
+|    1    0    3 |    3    1    0 | 249  00249P
+|    1    0    3 |    3    1    0 | 272  00272P
+|    0    1    3 |    2    2    0 | 277  00277P
+|    0    1    3 |    3    0    1 | 298  00298P
+|    0    0    4 |    2    1    1 | 305  00305P
+|    0    0    4 |    1    3    0 | 308  00308P
+|    0    2    2 |    3    1    0 | 324  00324P
+|    0    0    4 |    2    1    1 | 355  00355P
+-----------------------------------
+ 
+TABLE 23.5 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 1 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY MEASURE)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  1   |  -.10 |    .713  .95  .94 |h    8 Item.8  |
+|  1   |  -.31 |    .660  .94  .94 |e    9 Item.9  |
+|  1   |  -.37 |    .417 1.33 1.72 |b    7 Item.7  |
+|  1   |   .38 |    .265  .68  .67 |E   12 Item.12 |
+|  1   |   .14 |    .085  .93  .93 |H   14 Item.14 |
+|  1   |   .20 |    .065  .70  .70 |G   13 Item.13 |
+|  1   |  -.21 |    .050 1.09 1.18 |f    6 Item.6  |
+|  1   |   .52 |    .035  .76  .76 |B   17 Item.17 |
+|  1   |  -.09 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  1   |  -.40 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  1   |   .20 |   -.109  .91  .89 |F   10 Item.10 |
+|  1   |   .46 |   -.118  .80  .78 |C   15 Item.15 |
+|  1   |  -.20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  1   |   .41 |   -.190  .85  .90 |D   11 Item.11 |
+|  1   |   .59 |   -.435  .86  .88 |A   16 Item.16 |
+|  1   |  -.36 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  1   |  -.37 |   -.746 1.59 2.31 |c    3 Item.3  |
+----------------------------------------------------
+ 
+TABLE 23.6 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 1 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY ENTRY)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  1   |  -.36 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  1   |  -.40 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  1   |  -.37 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  1   |  -.09 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  1   |  -.20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  1   |  -.21 |    .050 1.09 1.18 |f    6 Item.6  |
+|  1   |  -.37 |    .417 1.33 1.72 |b    7 Item.7  |
+|  1   |  -.10 |    .713  .95  .94 |h    8 Item.8  |
+|  1   |  -.31 |    .660  .94  .94 |e    9 Item.9  |
+|  1   |   .20 |   -.109  .91  .89 |F   10 Item.10 |
+|  1   |   .41 |   -.190  .85  .90 |D   11 Item.11 |
+|  1   |   .38 |    .265  .68  .67 |E   12 Item.12 |
+|  1   |   .20 |    .065  .70  .70 |G   13 Item.13 |
+|  1   |   .14 |    .085  .93  .93 |H   14 Item.14 |
+|  1   |   .46 |   -.118  .80  .78 |C   15 Item.15 |
+|  1   |   .59 |   -.435  .86  .88 |A   16 Item.16 |
+|  1   |   .52 |    .035  .76  .76 |B   17 Item.17 |
+----------------------------------------------------
+ 
+TABLE 23.7 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+ 
+       RAW RESIDUAL CONTRAST 2 PLOT
+ 
+      -1                                0                                1
+      -+--------------------------------+--------------------------------+- COUNT
+   .7 +                                 |                                 +
+      |                                 | G                               | 1
+C  .6 +                                 |                                 +
+O     |                  d              |                                 | 1
+N  .5 +                                 |                                 +
+T     |                               a |                                 | 1
+R  .4 +                                 |                                 +
+A     |                                 |                                 |
+S  .3 +                                 |        E                        + 1
+T     |                                 |                                 |
+   .2 +                           D     |B                                + 2
+2     |                                 |                                 |
+   .1 +                               I |                                 + 1
+L     |                                 |                                 |
+O  .0 +---------------------------------|---------------------------------+
+A     |                                 |                       h         | 1
+D -.1 +        c          A             |                                 + 2
+I     |                                 |                                 |
+N -.2 +                                 |                     e           + 1
+G     |                                 |             b                   | 1
+  -.3 +                                 | f                               + 1
+      |                            CgF  |  H                              | 4
+  -.4 +                                 |                                 +
+      -+--------------------------------+--------------------------------+-
+      -1                                0                                1
+                                  ITEM MEASURE
+ COUNT:        1         11       1 3 2  121     1    1       1 1
+ 
+TABLE 23.8 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 2 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY LOADING)
+ 
+---------------------------------------------------- ---------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         | |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    | |LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------| |-------+-------------------+---------------|
+|  2   |   .65 |    .065  .70  .70 |G   13 Item.13 | |  -.36 |   -.118  .80  .78 |C   15 Item.15 |
+|  2   |   .57 |   -.450 1.24 1.50 |d    1 Item.1  | |  -.36 |    .085  .93  .93 |H   14 Item.14 |
+|  2   |   .43 |   -.065 1.03 1.13 |a    2 Item.2  | |  -.33 |   -.109  .91  .89 |F   10 Item.10 |
+|  2   |   .31 |    .265  .68  .67 |E   12 Item.12 | |  -.33 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  2   |   .20 |    .035  .76  .76 |B   17 Item.17 | |  -.28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  2   |   .19 |   -.190  .85  .90 |D   11 Item.11 | |  -.23 |    .417 1.33 1.72 |b    7 Item.7  |
+|  2   |   .08 |   -.053 1.40 1.47 |I    4 Item.4  | |  -.19 |    .660  .94  .94 |e    9 Item.9  |
+|      |       |                   |               | |  -.12 |   -.435  .86  .88 |A   16 Item.16 |
+|      |       |                   |               | |  -.11 |   -.746 1.59 2.31 |c    3 Item.3  |
+|      |       |                   |               | |  -.03 |    .713  .95  .94 |h    8 Item.8  |
+---------------------------------------------------- ---------------------------------------------
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  2   |   .65 |    .065  .70  .70 |G   13 Item.13 |
+|  2   |   .57 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  2   |   .43 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  2   |   .31 |    .265  .68  .67 |E   12 Item.12 |
+|  2   |   .20 |    .035  .76  .76 |B   17 Item.17 |
+|  2   |   .19 |   -.190  .85  .90 |D   11 Item.11 |
+|  2   |   .08 |   -.053 1.40 1.47 |I    4 Item.4  |
+|      |-------+-------------------+---------------|
+|  2   |  -.36 |   -.118  .80  .78 |C   15 Item.15 |
+|  2   |  -.36 |    .085  .93  .93 |H   14 Item.14 |
+|  2   |  -.33 |   -.109  .91  .89 |F   10 Item.10 |
+|  2   |  -.33 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  2   |  -.28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  2   |  -.23 |    .417 1.33 1.72 |b    7 Item.7  |
+|  2   |  -.19 |    .660  .94  .94 |e    9 Item.9  |
+|  2   |  -.12 |   -.435  .86  .88 |A   16 Item.16 |
+|  2   |  -.11 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  2   |  -.03 |    .713  .95  .94 |h    8 Item.8  |
+----------------------------------------------------
+ 
+TABLE 23.9 C:\Users\ka24d\GitHub\quiet-quitting\0 ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ ITEM CONTRAST 2 CONTRASTING RESPONSES BY PERSONS
+ 
+-----------------------------------
+|        PERSON FAVORS TOP        |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    3    0    0 |    0    1    2 | 36   00036P
+|    3    0    0 |    0    1    2 | 73   00073P
+|    2    1    0 |    0    0    3 | 165  00165P
+|    2    1    0 |    0    0    3 | 223  00223P
+|    3    0    0 |    0    1    2 | 235  00235P
+|    2    1    0 |    0    0    3 | 270  00270P
+|    3    0    0 |    0    1    2 | 277  00277P
+|    3    0    0 |    0    1    2 | 356  00356P
+|    2    1    0 |    0    1    2 | 6    00006P
+|    2    1    0 |    0    1    2 | 72   00072P
+|    2    0    1 |    0    0    3 | 76   00076P
+|    2    0    1 |    0    0    3 | 110  00110P
+|    3    0    0 |    1    0    2 | 111  00111P
+|    2    0    1 |    0    0    3 | 115  00115P
+|    3    0    0 |    1    0    2 | 126  00126P
+|    2    0    1 |    0    0    3 | 145  00145P
+|    2    1    0 |    0    1    2 | 192  00192P
+|    3    0    0 |    1    0    2 | 272  00272P
+|    3    0    0 |    0    2    1 | 290  00290P
+|    3    0    0 |    0    2    1 | 291  00291P
+|    2    1    0 |    0    1    2 | 335  00335P
+|    2    1    0 |    0    1    2 | 340  00340P
+|    2    0    1 |    0    0    3 | 350  00350P
+|    3    0    0 |    1    0    2 | 366  00366P
+|    2    1    0 |    0    1    2 | 379  00379P
+-----------------------------------
+-----------------------------------
+|        PERSON FAVORS BOTTOM     |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    0    0    3 |    3    0    0 | 74   00074P
+|    0    0    3 |    3    0    0 | 129  00129P
+|    0    0    3 |    3    0    0 | 209  00209P
+|    0    0    3 |    3    0    0 | 304  00304P
+|    0    0    3 |    3    0    0 | 388  00388P
+|    0    1    2 |    3    0    0 | 2    00002P
+|    0    1    2 |    3    0    0 | 161  00161P
+|    0    1    2 |    3    0    0 | 218  00218P
+|    0    0    3 |    2    1    0 | 353  00353P
+|    0    1    2 |    2    1    0 | 1    00001P
+|    0    2    1 |    3    0    0 | 7    00007P
+|    0    0    3 |    1    2    0 | 22   00022P
+|    0    0    3 |    2    0    1 | 51   00051P
+|    0    2    1 |    3    0    0 | 265  00265P
+|    0    1    2 |    2    1    0 | 276  00276P
+|    1    0    2 |    3    0    0 | 320  00320P
+|    0    1    2 |    2    1    0 | 327  00327P
+-----------------------------------
+ 
+TABLE 23.10 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 2 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY MEASURE)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  2   |  -.03 |    .713  .95  .94 |h    8 Item.8  |
+|  2   |  -.19 |    .660  .94  .94 |e    9 Item.9  |
+|  2   |  -.23 |    .417 1.33 1.72 |b    7 Item.7  |
+|  2   |   .31 |    .265  .68  .67 |E   12 Item.12 |
+|  2   |  -.36 |    .085  .93  .93 |H   14 Item.14 |
+|  2   |   .65 |    .065  .70  .70 |G   13 Item.13 |
+|  2   |  -.28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  2   |   .20 |    .035  .76  .76 |B   17 Item.17 |
+|  2   |   .08 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  2   |   .43 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  2   |  -.33 |   -.109  .91  .89 |F   10 Item.10 |
+|  2   |  -.36 |   -.118  .80  .78 |C   15 Item.15 |
+|  2   |  -.33 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  2   |   .19 |   -.190  .85  .90 |D   11 Item.11 |
+|  2   |  -.12 |   -.435  .86  .88 |A   16 Item.16 |
+|  2   |   .57 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  2   |  -.11 |   -.746 1.59 2.31 |c    3 Item.3  |
+----------------------------------------------------
+ 
+TABLE 23.11 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 2 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY ENTRY)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  2   |   .57 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  2   |   .43 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  2   |  -.11 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  2   |   .08 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  2   |  -.33 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  2   |  -.28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  2   |  -.23 |    .417 1.33 1.72 |b    7 Item.7  |
+|  2   |  -.03 |    .713  .95  .94 |h    8 Item.8  |
+|  2   |  -.19 |    .660  .94  .94 |e    9 Item.9  |
+|  2   |  -.33 |   -.109  .91  .89 |F   10 Item.10 |
+|  2   |   .19 |   -.190  .85  .90 |D   11 Item.11 |
+|  2   |   .31 |    .265  .68  .67 |E   12 Item.12 |
+|  2   |   .65 |    .065  .70  .70 |G   13 Item.13 |
+|  2   |  -.36 |    .085  .93  .93 |H   14 Item.14 |
+|  2   |  -.36 |   -.118  .80  .78 |C   15 Item.15 |
+|  2   |  -.12 |   -.435  .86  .88 |A   16 Item.16 |
+|  2   |   .20 |    .035  .76  .76 |B   17 Item.17 |
+----------------------------------------------------
+ 
+TABLE 23.12 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+ 
+       RAW RESIDUAL CONTRAST 3 PLOT
+ 
+      -1                                0                                1
+      -+--------------------------------+--------------------------------+- COUNT
+      |                                 |        E                        | 1
+   .5 +                                 |                                 +
+C     |                                 |                     e h         | 2
+O  .4 +                                 |                                 +
+N     |                                 |                                 |
+T  .3 +                                 |Bf                               + 2
+R     |                                 |                                 |
+A  .2 +                             F   |                                 + 1
+S     |                                 |                                 |
+T  .1 +                               a |                                 + 1
+      |                             g   |                                 | 1
+3  .0 +---------------------------------|-G-------------------------------+ 1
+      |                                 |  H                              | 1
+L -.1 +                                 |                                 +
+O     |                                 |             b                   | 1
+A -.2 +                             C   |                                 + 1
+D     |                  d              |                                 | 1
+I -.3 +                   A       D     |                                 + 2
+N     |        c                        |                                 | 1
+G -.4 +                                 |                                 +
+      |                               I |                                 | 1
+  -.5 +                                 |                                 +
+      -+--------------------------------+--------------------------------+-
+      -1                                0                                1
+                                  ITEM MEASURE
+ COUNT:        1         11       1 3 2  121     1    1       1 1
+ 
+TABLE 23.13 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 3 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY LOADING)
+ 
+---------------------------------------------------- ---------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         | |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    | |LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------| |-------+-------------------+---------------|
+|  3   |   .54 |    .265  .68  .67 |E   12 Item.12 | |  -.46 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  3   |   .46 |    .660  .94  .94 |e    9 Item.9  | |  -.33 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  3   |   .45 |    .713  .95  .94 |h    8 Item.8  | |  -.31 |   -.435  .86  .88 |A   16 Item.16 |
+|  3   |   .29 |    .035  .76  .76 |B   17 Item.17 | |  -.30 |   -.190  .85  .90 |D   11 Item.11 |
+|  3   |   .28 |    .050 1.09 1.18 |f    6 Item.6  | |  -.24 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  3   |   .22 |   -.109  .91  .89 |F   10 Item.10 | |  -.22 |   -.118  .80  .78 |C   15 Item.15 |
+|  3   |   .09 |   -.065 1.03 1.13 |a    2 Item.2  | |  -.17 |    .417 1.33 1.72 |b    7 Item.7  |
+|  3   |   .04 |   -.124 1.02 1.04 |g    5 Item.5  | |  -.07 |    .085  .93  .93 |H   14 Item.14 |
+|  3   |   .02 |    .065  .70  .70 |G   13 Item.13 | |       |                   |               |
+---------------------------------------------------- ---------------------------------------------
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  3   |   .54 |    .265  .68  .67 |E   12 Item.12 |
+|  3   |   .46 |    .660  .94  .94 |e    9 Item.9  |
+|  3   |   .45 |    .713  .95  .94 |h    8 Item.8  |
+|  3   |   .29 |    .035  .76  .76 |B   17 Item.17 |
+|  3   |   .28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  3   |   .22 |   -.109  .91  .89 |F   10 Item.10 |
+|  3   |   .09 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  3   |   .04 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  3   |   .02 |    .065  .70  .70 |G   13 Item.13 |
+|      |-------+-------------------+---------------|
+|  3   |  -.46 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  3   |  -.33 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  3   |  -.31 |   -.435  .86  .88 |A   16 Item.16 |
+|  3   |  -.30 |   -.190  .85  .90 |D   11 Item.11 |
+|  3   |  -.24 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  3   |  -.22 |   -.118  .80  .78 |C   15 Item.15 |
+|  3   |  -.17 |    .417 1.33 1.72 |b    7 Item.7  |
+|  3   |  -.07 |    .085  .93  .93 |H   14 Item.14 |
+----------------------------------------------------
+ 
+TABLE 23.14 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ ITEM CONTRAST 3 CONTRASTING RESPONSES BY PERSONS
+ 
+-----------------------------------
+|        PERSON FAVORS TOP        |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    3    0    0 |    0    1    2 | 9    00009P
+|    2    1    0 |    0    0    3 | 336  00336P
+|    2    1    0 |    0    0    3 | 384  00384P
+|    3    0    0 |    1    0    2 | 8    00008P
+|    2    1    0 |    0    1    2 | 28   00028P
+|    2    1    0 |    0    1    2 | 42   00042P
+|    2    1    0 |    0    1    2 | 139  00139P
+|    1    2    0 |    0    0    3 | 163  00163P
+|    2    0    1 |    0    0    3 | 200  00200P
+|    2    1    0 |    0    1    2 | 327  00327P
+|    2    1    0 |    0    1    2 | 333  00333P
+|    2    1    0 |    0    1    2 | 343  00343P
+-----------------------------------
+-----------------------------------
+|        PERSON FAVORS BOTTOM     |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    0    0    3 |    3    0    0 | 29   00029P
+|    0    0    3 |    3    0    0 | 247  00247P
+|    0    1    2 |    3    0    0 | 15   00015P
+|    0    0    3 |    2    1    0 | 190  00190P
+|    0    0    3 |    2    1    0 | 206  00206P
+|    0    1    2 |    3    0    0 | 249  00249P
+|    0    1    2 |    3    0    0 | 383  00383P
+|    0    0    3 |    2    0    1 | 18   00018P
+|    0    0    3 |    1    2    0 | 21   00021P
+|    0    2    1 |    3    0    0 | 57   00057P
+|    1    0    2 |    3    0    0 | 71   00071P
+|    0    1    2 |    2    1    0 | 87   00087P
+|    1    0    2 |    3    0    0 | 89   00089P
+|    0    1    2 |    2    1    0 | 141  00141P
+|    0    2    1 |    3    0    0 | 167  00167P
+|    0    1    2 |    2    1    0 | 210  00210P
+|    0    1    2 |    2    1    0 | 218  00218P
+|    0    0    3 |    2    0    1 | 240  00240P
+|    1    0    2 |    3    0    0 | 242  00242P
+|    0    0    3 |    1    2    0 | 258  00258P
+|    0    1    2 |    2    1    0 | 266  00266P
+|    0    1    2 |    2    1    0 | 276  00276P
+|    0    1    2 |    2    1    0 | 284  00284P
+|    0    1    2 |    2    1    0 | 323  00323P
+|    0    0    3 |    1    2    0 | 332  00332P
+|    0    0    3 |    1    2    0 | 341  00341P
+-----------------------------------
+ 
+TABLE 23.15 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 3 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY MEASURE)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  3   |   .45 |    .713  .95  .94 |h    8 Item.8  |
+|  3   |   .46 |    .660  .94  .94 |e    9 Item.9  |
+|  3   |  -.17 |    .417 1.33 1.72 |b    7 Item.7  |
+|  3   |   .54 |    .265  .68  .67 |E   12 Item.12 |
+|  3   |  -.07 |    .085  .93  .93 |H   14 Item.14 |
+|  3   |   .02 |    .065  .70  .70 |G   13 Item.13 |
+|  3   |   .28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  3   |   .29 |    .035  .76  .76 |B   17 Item.17 |
+|  3   |  -.46 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  3   |   .09 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  3   |   .22 |   -.109  .91  .89 |F   10 Item.10 |
+|  3   |  -.22 |   -.118  .80  .78 |C   15 Item.15 |
+|  3   |   .04 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  3   |  -.30 |   -.190  .85  .90 |D   11 Item.11 |
+|  3   |  -.31 |   -.435  .86  .88 |A   16 Item.16 |
+|  3   |  -.24 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  3   |  -.33 |   -.746 1.59 2.31 |c    3 Item.3  |
+----------------------------------------------------
+ 
+TABLE 23.16 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 3 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY ENTRY)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  3   |  -.24 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  3   |   .09 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  3   |  -.33 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  3   |  -.46 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  3   |   .04 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  3   |   .28 |    .050 1.09 1.18 |f    6 Item.6  |
+|  3   |  -.17 |    .417 1.33 1.72 |b    7 Item.7  |
+|  3   |   .45 |    .713  .95  .94 |h    8 Item.8  |
+|  3   |   .46 |    .660  .94  .94 |e    9 Item.9  |
+|  3   |   .22 |   -.109  .91  .89 |F   10 Item.10 |
+|  3   |  -.30 |   -.190  .85  .90 |D   11 Item.11 |
+|  3   |   .54 |    .265  .68  .67 |E   12 Item.12 |
+|  3   |   .02 |    .065  .70  .70 |G   13 Item.13 |
+|  3   |  -.07 |    .085  .93  .93 |H   14 Item.14 |
+|  3   |  -.22 |   -.118  .80  .78 |C   15 Item.15 |
+|  3   |  -.31 |   -.435  .86  .88 |A   16 Item.16 |
+|  3   |   .29 |    .035  .76  .76 |B   17 Item.17 |
+----------------------------------------------------
+ 
+TABLE 23.17 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+ 
+       RAW RESIDUAL CONTRAST 4 PLOT
+ 
+      -1                                0                                1
+      -+--------------------------------+--------------------------------+- COUNT
+   .7 +                                 |                                 +
+      |                                 |  H                              | 1
+   .6 +                                 |                                 +
+C     |                                 |                                 |
+O  .5 +                                 |                                 +
+N     |                                 |                                 |
+T  .4 +                               a |                                 + 1
+R     |                             F   |                                 | 1
+A  .3 +                                 |                                 +
+S     |                                 |                                 |
+T  .2 +                             g   |                                 + 1
+      |                                 |                                 |
+4  .1 +        c         d              | G                   e           + 4
+      |                                 |                                 |
+L  .0 +---------------------------------|B--------------------------------+ 1
+O     |                                 |                                 |
+A -.1 +                   A       D C   |                                 + 3
+D     |                                 |        E                        | 1
+I -.2 +                                 |                                 +
+N     |                                 |                                 |
+G -.3 +                                 |                                 +
+      |                               I |             b                   | 2
+  -.4 +                                 | f                               + 1
+      |                                 |                       h         | 1
+  -.5 +                                 |                                 +
+      -+--------------------------------+--------------------------------+-
+      -1                                0                                1
+                                  ITEM MEASURE
+ COUNT:        1         11       1 3 2  121     1    1       1 1
+ 
+TABLE 23.18 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 4 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY LOADING)
+ 
+---------------------------------------------------- ---------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         | |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    | |LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------| |-------+-------------------+---------------|
+|  4   |   .67 |    .085  .93  .93 |H   14 Item.14 | |  -.45 |    .713  .95  .94 |h    8 Item.8  |
+|  4   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  | |  -.39 |    .050 1.09 1.18 |f    6 Item.6  |
+|  4   |   .36 |   -.109  .91  .89 |F   10 Item.10 | |  -.36 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  4   |   .20 |   -.124 1.02 1.04 |g    5 Item.5  | |  -.34 |    .417 1.33 1.72 |b    7 Item.7  |
+|  4   |   .11 |   -.450 1.24 1.50 |d    1 Item.1  | |  -.13 |    .265  .68  .67 |E   12 Item.12 |
+|  4   |   .11 |    .660  .94  .94 |e    9 Item.9  | |  -.10 |   -.118  .80  .78 |C   15 Item.15 |
+|  4   |   .10 |    .065  .70  .70 |G   13 Item.13 | |  -.09 |   -.435  .86  .88 |A   16 Item.16 |
+|  4   |   .08 |   -.746 1.59 2.31 |c    3 Item.3  | |  -.09 |   -.190  .85  .90 |D   11 Item.11 |
+|  4   |   .02 |    .035  .76  .76 |B   17 Item.17 | |       |                   |               |
+---------------------------------------------------- ---------------------------------------------
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  4   |   .67 |    .085  .93  .93 |H   14 Item.14 |
+|  4   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  4   |   .36 |   -.109  .91  .89 |F   10 Item.10 |
+|  4   |   .20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  4   |   .11 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  4   |   .11 |    .660  .94  .94 |e    9 Item.9  |
+|  4   |   .10 |    .065  .70  .70 |G   13 Item.13 |
+|  4   |   .08 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  4   |   .02 |    .035  .76  .76 |B   17 Item.17 |
+|      |-------+-------------------+---------------|
+|  4   |  -.45 |    .713  .95  .94 |h    8 Item.8  |
+|  4   |  -.39 |    .050 1.09 1.18 |f    6 Item.6  |
+|  4   |  -.36 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  4   |  -.34 |    .417 1.33 1.72 |b    7 Item.7  |
+|  4   |  -.13 |    .265  .68  .67 |E   12 Item.12 |
+|  4   |  -.10 |   -.118  .80  .78 |C   15 Item.15 |
+|  4   |  -.09 |   -.435  .86  .88 |A   16 Item.16 |
+|  4   |  -.09 |   -.190  .85  .90 |D   11 Item.11 |
+----------------------------------------------------
+ 
+TABLE 23.19 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ ITEM CONTRAST 4 CONTRASTING RESPONSES BY PERSONS
+ 
+-----------------------------------
+|        PERSON FAVORS TOP        |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    3    0    0 |    0    0    3 | 260  00260P
+|    2    1    0 |    0    0    3 | 79   00079P
+|    2    1    0 |    0    0    3 | 80   00080P
+|    2    1    0 |    0    0    3 | 185  00185P
+|    3    0    0 |    0    1    2 | 201  00201P
+|    2    1    0 |    0    0    3 | 398  00398P
+|    2    1    0 |    0    1    2 | 19   00019P
+|    2    1    0 |    0    1    2 | 48   00048P
+|    2    1    0 |    0    1    2 | 59   00059P
+|    2    1    0 |    0    1    2 | 70   00070P
+|    1    2    0 |    0    0    3 | 133  00133P
+|    3    0    0 |    1    0    2 | 217  00217P
+|    2    1    0 |    0    1    2 | 254  00254P
+|    3    0    0 |    0    2    1 | 264  00264P
+|    2    1    0 |    0    1    2 | 274  00274P
+|    2    0    1 |    0    0    3 | 275  00275P
+|    2    1    0 |    0    1    2 | 278  00278P
+|    3    0    0 |    1    0    2 | 320  00320P
+|    2    1    0 |    0    1    2 | 404  00404P
+-----------------------------------
+-----------------------------------
+|        PERSON FAVORS BOTTOM     |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    0    0    3 |    2    1    0 | 115  00115P
+|    0    0    3 |    2    1    0 | 199  00199P
+|    0    1    2 |    3    0    0 | 241  00241P
+|    0    1    2 |    3    0    0 | 348  00348P
+|    0    0    3 |    2    1    0 | 400  00400P
+|    0    1    2 |    2    1    0 | 41   00041P
+|    0    1    2 |    2    1    0 | 122  00122P
+|    1    0    2 |    3    0    0 | 145  00145P
+|    0    0    3 |    2    0    1 | 206  00206P
+|    0    0    3 |    1    2    0 | 236  00236P
+|    0    1    2 |    2    1    0 | 257  00257P
+|    0    1    2 |    2    1    0 | 374  00374P
+-----------------------------------
+ 
+TABLE 23.20 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 4 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY MEASURE)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  4   |  -.45 |    .713  .95  .94 |h    8 Item.8  |
+|  4   |   .11 |    .660  .94  .94 |e    9 Item.9  |
+|  4   |  -.34 |    .417 1.33 1.72 |b    7 Item.7  |
+|  4   |  -.13 |    .265  .68  .67 |E   12 Item.12 |
+|  4   |   .67 |    .085  .93  .93 |H   14 Item.14 |
+|  4   |   .10 |    .065  .70  .70 |G   13 Item.13 |
+|  4   |  -.39 |    .050 1.09 1.18 |f    6 Item.6  |
+|  4   |   .02 |    .035  .76  .76 |B   17 Item.17 |
+|  4   |  -.36 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  4   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  4   |   .36 |   -.109  .91  .89 |F   10 Item.10 |
+|  4   |  -.10 |   -.118  .80  .78 |C   15 Item.15 |
+|  4   |   .20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  4   |  -.09 |   -.190  .85  .90 |D   11 Item.11 |
+|  4   |  -.09 |   -.435  .86  .88 |A   16 Item.16 |
+|  4   |   .11 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  4   |   .08 |   -.746 1.59 2.31 |c    3 Item.3  |
+----------------------------------------------------
+ 
+TABLE 23.21 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 4 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY ENTRY)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  4   |   .11 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  4   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  4   |   .08 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  4   |  -.36 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  4   |   .20 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  4   |  -.39 |    .050 1.09 1.18 |f    6 Item.6  |
+|  4   |  -.34 |    .417 1.33 1.72 |b    7 Item.7  |
+|  4   |  -.45 |    .713  .95  .94 |h    8 Item.8  |
+|  4   |   .11 |    .660  .94  .94 |e    9 Item.9  |
+|  4   |   .36 |   -.109  .91  .89 |F   10 Item.10 |
+|  4   |  -.09 |   -.190  .85  .90 |D   11 Item.11 |
+|  4   |  -.13 |    .265  .68  .67 |E   12 Item.12 |
+|  4   |   .10 |    .065  .70  .70 |G   13 Item.13 |
+|  4   |   .67 |    .085  .93  .93 |H   14 Item.14 |
+|  4   |  -.10 |   -.118  .80  .78 |C   15 Item.15 |
+|  4   |  -.09 |   -.435  .86  .88 |A   16 Item.16 |
+|  4   |   .02 |    .035  .76  .76 |B   17 Item.17 |
+----------------------------------------------------
+ 
+TABLE 23.22 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+    Unexplned variance in 5th contrast =          1.2   3.5%   7.1%
+ 
+       RAW RESIDUAL CONTRAST 5 PLOT
+ 
+      -1                                0                                1
+      -+--------------------------------+--------------------------------+- COUNT
+   .5 +                             C   |                                 + 1
+C     |                                 |                                 |
+O  .4 +                               a |                                 + 1
+N     |                   A             |                                 | 1
+T  .3 +                                 |                                 +
+R     |                                 |                       h         | 1
+A  .2 +                  d              |                                 + 1
+S     |                                 |  H                              | 1
+T  .1 +                                 |                                 +
+      |                                 | f                               | 1
+5  .0 +---------------------------------|-------------b-------e-----------+ 2
+      |                                 |                                 |
+L -.1 +                                 | G                               + 1
+O     |                                 |B       E                        | 2
+A -.2 +        c                        |                                 + 1
+D     |                           D g   |                                 | 2
+I -.3 +                                 |                                 +
+N     |                                 |                                 |
+G -.4 +                             F I |                                 + 2
+      |                                 |                                 |
+      -+--------------------------------+--------------------------------+-
+      -1                                0                                1
+                                  ITEM MEASURE
+ COUNT:        1         11       1 3 2  121     1    1       1 1
+ 
+TABLE 23.23 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 5 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+    Unexplned variance in 5th contrast =          1.2   3.5%   7.1%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY LOADING)
+ 
+---------------------------------------------------- ---------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         | |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    | |LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------| |-------+-------------------+---------------|
+|  5   |   .50 |   -.118  .80  .78 |C   15 Item.15 | |  -.40 |   -.109  .91  .89 |F   10 Item.10 |
+|  5   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  | |  -.40 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  5   |   .36 |   -.435  .86  .88 |A   16 Item.16 | |  -.27 |   -.190  .85  .90 |D   11 Item.11 |
+|  5   |   .27 |    .713  .95  .94 |h    8 Item.8  | |  -.24 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  5   |   .22 |   -.450 1.24 1.50 |d    1 Item.1  | |  -.19 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  5   |   .15 |    .085  .93  .93 |H   14 Item.14 | |  -.15 |    .035  .76  .76 |B   17 Item.17 |
+|  5   |   .07 |    .050 1.09 1.18 |f    6 Item.6  | |  -.14 |    .265  .68  .67 |E   12 Item.12 |
+|  5   |   .02 |    .417 1.33 1.72 |b    7 Item.7  | |  -.08 |    .065  .70  .70 |G   13 Item.13 |
+|  5   |   .01 |    .660  .94  .94 |e    9 Item.9  | |       |                   |               |
+---------------------------------------------------- ---------------------------------------------
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  5   |   .50 |   -.118  .80  .78 |C   15 Item.15 |
+|  5   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  5   |   .36 |   -.435  .86  .88 |A   16 Item.16 |
+|  5   |   .27 |    .713  .95  .94 |h    8 Item.8  |
+|  5   |   .22 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  5   |   .15 |    .085  .93  .93 |H   14 Item.14 |
+|  5   |   .07 |    .050 1.09 1.18 |f    6 Item.6  |
+|  5   |   .02 |    .417 1.33 1.72 |b    7 Item.7  |
+|  5   |   .01 |    .660  .94  .94 |e    9 Item.9  |
+|      |-------+-------------------+---------------|
+|  5   |  -.40 |   -.109  .91  .89 |F   10 Item.10 |
+|  5   |  -.40 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  5   |  -.27 |   -.190  .85  .90 |D   11 Item.11 |
+|  5   |  -.24 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  5   |  -.19 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  5   |  -.15 |    .035  .76  .76 |B   17 Item.17 |
+|  5   |  -.14 |    .265  .68  .67 |E   12 Item.12 |
+|  5   |  -.08 |    .065  .70  .70 |G   13 Item.13 |
+----------------------------------------------------
+ 
+TABLE 23.24 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ ITEM CONTRAST 5 CONTRASTING RESPONSES BY PERSONS
+ 
+-----------------------------------
+|        PERSON FAVORS TOP        |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    2    1    0 |    0    0    3 | 198  00198P
+|    2    1    0 |    0    1    2 | 8    00008P
+|    3    0    0 |    1    0    2 | 14   00014P
+|    3    0    0 |    1    0    2 | 18   00018P
+|    2    1    0 |    0    1    2 | 26   00026P
+|    2    0    1 |    0    0    3 | 165  00165P
+|    2    1    0 |    0    1    2 | 175  00175P
+|    2    1    0 |    0    1    2 | 252  00252P
+|    3    0    0 |    0    2    1 | 259  00259P
+|    2    1    0 |    0    1    2 | 274  00274P
+|    2    1    0 |    0    1    2 | 275  00275P
+|    3    0    0 |    0    2    1 | 285  00285P
+|    2    1    0 |    0    1    2 | 307  00307P
+|    3    0    0 |    1    0    2 | 339  00339P
+|    3    0    0 |    1    0    2 | 373  00373P
+-----------------------------------
+-----------------------------------
+|        PERSON FAVORS BOTTOM     |
+| TOP 3 ITEMS    | BOTTOM 3 ITEMS |
+| HIGH  EXP. LOW | HIGH  EXP. LOW |
+|----------------+----------------|
+|    0    0    3 |    3    0    0 | 330  00330P
+|    0    0    3 |    2    1    0 | 98   00098P
+|    0    0    3 |    2    1    0 | 282  00282P
+|    0    1    2 |    2    1    0 | 16   00016P
+|    0    1    2 |    2    1    0 | 65   00065P
+|    0    0    3 |    1    2    0 | 154  00154P
+|    0    0    3 |    1    2    0 | 166  00166P
+|    1    0    2 |    3    0    0 | 186  00186P
+|    1    0    2 |    3    0    0 | 296  00296P
+|    0    2    1 |    3    0    0 | 392  00392P
+-----------------------------------
+ 
+TABLE 23.25 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 5 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+    Unexplned variance in 5th contrast =          1.2   3.5%   7.1%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY MEASURE)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  5   |   .27 |    .713  .95  .94 |h    8 Item.8  |
+|  5   |   .01 |    .660  .94  .94 |e    9 Item.9  |
+|  5   |   .02 |    .417 1.33 1.72 |b    7 Item.7  |
+|  5   |  -.14 |    .265  .68  .67 |E   12 Item.12 |
+|  5   |   .15 |    .085  .93  .93 |H   14 Item.14 |
+|  5   |  -.08 |    .065  .70  .70 |G   13 Item.13 |
+|  5   |   .07 |    .050 1.09 1.18 |f    6 Item.6  |
+|  5   |  -.15 |    .035  .76  .76 |B   17 Item.17 |
+|  5   |  -.40 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  5   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  5   |  -.40 |   -.109  .91  .89 |F   10 Item.10 |
+|  5   |   .50 |   -.118  .80  .78 |C   15 Item.15 |
+|  5   |  -.24 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  5   |  -.27 |   -.190  .85  .90 |D   11 Item.11 |
+|  5   |   .36 |   -.435  .86  .88 |A   16 Item.16 |
+|  5   |   .22 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  5   |  -.19 |   -.746 1.59 2.31 |c    3 Item.3  |
+----------------------------------------------------
+ 
+TABLE 23.26 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+ CONTRAST 5 FROM PRINCIPAL COMPONENT ANALYSIS OF
+     Table of RAW RESIDUAL variance (in Eigenvalue units)
+                                                 -- Empirical --    Modeled
+Total raw variance in observations     =         34.5 100.0%         100.0%
+  Raw variance explained by measures   =         17.5  50.7%          50.7%
+    Raw variance explained by persons  =         14.7  42.6%          42.6%
+    Raw Variance explained by items    =          2.8   8.1%           8.1%
+  Raw unexplained variance (total)     =         17.0  49.3% 100.0%   49.3%
+    Unexplned variance in 1st contrast =          2.0   5.8%  11.8%
+    Unexplned variance in 2nd contrast =          1.8   5.2%  10.5%
+    Unexplned variance in 3rd contrast =          1.6   4.6%   9.3%
+    Unexplned variance in 4th contrast =          1.5   4.2%   8.5%
+    Unexplned variance in 5th contrast =          1.2   3.5%   7.1%
+ 
+  RAW RESIDUAL LOADINGS FOR ITEMS (SORTED BY ENTRY)
+ 
+----------------------------------------------------
+|CON-  |       |       INFIT OUTFIT| ENTRY         |
+| TRAST|LOADING|MEASURE  MNSQ MNSQ |NUMBER ITEM    |
+|------+-------+-------------------+---------------|
+|  5   |   .22 |   -.450 1.24 1.50 |d    1 Item.1  |
+|  5   |   .38 |   -.065 1.03 1.13 |a    2 Item.2  |
+|  5   |  -.19 |   -.746 1.59 2.31 |c    3 Item.3  |
+|  5   |  -.40 |   -.053 1.40 1.47 |I    4 Item.4  |
+|  5   |  -.24 |   -.124 1.02 1.04 |g    5 Item.5  |
+|  5   |   .07 |    .050 1.09 1.18 |f    6 Item.6  |
+|  5   |   .02 |    .417 1.33 1.72 |b    7 Item.7  |
+|  5   |   .27 |    .713  .95  .94 |h    8 Item.8  |
+|  5   |   .01 |    .660  .94  .94 |e    9 Item.9  |
+|  5   |  -.40 |   -.109  .91  .89 |F   10 Item.10 |
+|  5   |  -.27 |   -.190  .85  .90 |D   11 Item.11 |
+|  5   |  -.14 |    .265  .68  .67 |E   12 Item.12 |
+|  5   |  -.08 |    .065  .70  .70 |G   13 Item.13 |
+|  5   |   .15 |    .085  .93  .93 |H   14 Item.14 |
+|  5   |   .50 |   -.118  .80  .78 |C   15 Item.15 |
+|  5   |   .36 |   -.435  .86  .88 |A   16 Item.16 |
+|  5   |  -.15 |    .035  .76  .76 |B   17 Item.17 |
+----------------------------------------------------
+ 
+TABLE 23.99 C:\Users\ka24d\GitHub\quiet-quitting\ ZOU632WS.TXT Nov 26 15:28 2026
+INPUT: 407 PERSONS  17 ITEMS  MEASURED: 407 PERSONS  17 ITEMS  5 CATS     3.65.0
+--------------------------------------------------------------------------------
+ 
+     LARGEST OBSERVATION RESIDUAL CORRELATIONS
+     USED TO IDENTIFY DEPENDENT ITEMS
+-----------------------------------------
+|RESIDUL| ENTRY         | ENTRY         |
+|CORRELN|NUMBER ITEM    |NUMBER ITEM    |
+|-------+---------------+---------------|
+|   .31 |    15 Item.15 |    16 Item.16 |
+|   .30 |    12 Item.12 |    17 Item.17 |
+|   .24 |     1 Item.1  |     2 Item.2  |
+|-------+---------------+---------------|
+|  -.22 |     2 Item.2  |    10 Item.10 |
+|  -.22 |     1 Item.1  |    10 Item.10 |
+|  -.22 |     2 Item.2  |    11 Item.11 |
+|  -.21 |     1 Item.1  |    15 Item.15 |
+|  -.21 |     3 Item.3  |    13 Item.13 |
+|  -.21 |     9 Item.9  |    16 Item.16 |
+|  -.21 |     2 Item.2  |    15 Item.15 |
+-----------------------------------------
