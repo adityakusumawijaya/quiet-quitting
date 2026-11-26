@@ -9,7 +9,10 @@ NI = 17 ; Number of items
 NAME1 = 19 ; Starting column for person label in data record
 NAMLEN = 0 ; Length of person label
 XWIDE = 1 ; Matches the widest data value observed
-GROUPS = 0 ; Partial Credit model: in case items have different rating scales
+GROUPS = " " ; Rating Scale Model
+PRCOMP = R ;
+MNSQ = N ;
+UDECIMALS = 3 ;
 CODES = 12345 ; matches the data
 TOTALSCORE = Yes ; Include extreme responses in reported scores
 ; Person Label variables: columns in label: columns in line
