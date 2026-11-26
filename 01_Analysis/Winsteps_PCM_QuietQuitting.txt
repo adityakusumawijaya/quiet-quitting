@@ -11,6 +11,9 @@ NAMLEN = 0 ; Length of person label
 XWIDE = 1 ; Matches the widest data value observed
 GROUPS = 0 ; Partial Credit model: in case items have different rating scales
 CODES = 12345 ; matches the data
+PRCOMP = R ;
+MNSQ = N ;
+UDECIMALS = 3 ;
 TOTALSCORE = Yes ; Include extreme responses in reported scores
 ; Person Label variables: columns in label: columns in line
 &END ; Item labels follow: columns in label
