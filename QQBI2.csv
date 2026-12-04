@@ -1,408 +1,408 @@
-"","Jenis.Kelamin","Rentang.Usia","Sektor.Industri","Status.Kepegawaian","Masa.Kerja","Saya hanya menyelesaikan tugas sesuai instruksi.","Saya merasa pekerjaan saya sekarang hanya rutinitas yang harus dijalani.","Saya mempertimbangkan apakah usaha tambahan yang saya berikan sepadan dengan hasil atau manfaat yang saya terima.","Saya berhenti bekerja tepat pada jam pulang tanpa memperpanjang waktu kerja secara sukarela.","Saya merasa perusahaan lebih menuntut loyalitas daripada memberi timbal balik.","Saya tidak berusaha mengejar peluang atau tanggung jawab baru di pekerjaan ini.","Saya membatasi percakapan non-formal dengan atasan dan rekan kerja.","Saya menyelesaikan pekerjaan secukupnya tanpa berusaha membuat hasilnya lebih baik dari standar yang diminta.","Saya tidak lagi merasa memiliki ikatan emosional dengan pekerjaan saya.","Jika usaha tambahan tidak memberikan hasil atau benefit yang sebanding, motivasi saya untuk memberi lebih menurun.","Saya menganggap pekerjaan di luar kontrak kerja bukan bagian tanggung jawab saya.","Saya merasa cukup bekerja seperlunya ketika melihat rekan kerja saya melakukan hal yang sama.","Saya menyelesaikan pekerjaan sebatas tuntutan kontrak kerja sesuai dengan arahan atasan saya.","Saya kehilangan keinginan berkontribusi lebih karena janji perusahaan tidak dipenuhi.","Saya tidak lagi menawarkan diri untuk membantu pekerjaan di luar tanggung jawab formal saya.","Saya tidak mengambil pekerjaan tambahan di luar tanggung jawab formal saya ketika atasan saya tidak mewajibkannya.","Saya menjadi kurang tertarik untuk melakukan pekerjaan tambahan ketika rekan kerja saya juga menunjukkan hal yang sama."
-"1","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,4,2,3,2,2,2,3,3,2,2,2,3,4,2,4
-"2","Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,2,2,3,4,4,4,2,4,4,4,2,4,4,4,4
-"3","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,5,3,2,5,3,2,2,2,3,3,2,2,5,3,3,2
-"4","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",2,4,5,4,5,5,5,5,5,5,5,5,4,5,5,5,5
-"5","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,5,2,5,4,4,4,1,3,2,5,5,2,4,5,4,4
-"6","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,4,3,3,2,3,2,3,3,3,2,3,3,2
-"7","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,2,2,3,2,2,2,3,2,2,2,3,3,4,2
-"8","Laki-laki","26 - 35 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,4,2,2,3,4,1,5,4,2,4,5,1,4,4,5,5
-"9","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",5,5,1,4,5,5,2,5,5,5,5,5,5,5,5,5,5
-"10","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,5,1,1,1,3,1,1,2,2,1,1,2,2,2,2
-"11","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"12","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,1,2,2,2,2,2,1,2,4,1
-"13","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,5,2,2,2,2,2,1,1,2,1,2,2,1,1,1
-"14","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,2,2,2,1,2,2,4,2,3,2,4,4,4
-"15","Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,4,4,2,1,2,1,1,2,4,2,2,2,2,4,2
-"16","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,2,5,4,3,2,2,1,4,4,2,1,3,2,1,1,1
-"17","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,3,4,3,3,4,2,4,2,3,3,4,3,2,3,3,3
-"18","Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",1,3,4,1,2,1,2,1,1,1,3,1,2,1,3,4,3
-"19","Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,2,1,1,1,1,1,4,1,1,4,2,1,2,2
-"20","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,4,4,4,5,3,3,3,3,3,3,3,4,4,4,4
-"21","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,5,5,4,5,1,5,2,2,2,4,2,4,5,4,4,4
-"22","Perempuan","26 - 35 tahun","Lainnya","Lainnya","Kurang dari 6 bulan",1,1,4,5,4,3,5,1,3,3,3,1,1,3,5,5,3
-"23","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
-"24","Laki-laki","Di atas 45 tahun","Pendidikan / Akademisi","Lainnya","Lebih dari 5 tahun",4,4,4,4,3,3,2,2,1,4,4,2,4,5,5,4,5
-"25","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,1,2,2,2,2,2,3,3,2
-"26","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",2,5,5,2,2,5,2,4,4,3,4,4,4,5,5,4,3
-"27","Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",5,3,4,4,5,2,2,2,4,2,5,2,4,4,3,5,2
-"28","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",2,3,1,2,2,2,1,4,3,3,2,2,2,2,2,2,2
-"29","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,3,2,3,1,1,4,5,1,4,4,4,5,4
-"30","Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,1,5,2,1,1,5,1,1,1,2,1,1,1,1,1,1
-"31","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"32","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,2,4,4,2,4,2,4,4,4,4,4,4,4,3
-"33","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,5,4,5,4,5,4,5,4,5,4,5,5,4,5,4
-"34","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,1,3,4,3,3,1,3,3,2,2,2,3,4,2
-"35","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",5,5,5,4,5,5,4,5,4,5,5,5,5,5,5,5,5
-"36","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","3 - 5 tahun",5,5,3,5,3,1,1,1,3,3,1,1,5,2,1,5,3
-"37","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",2,4,4,4,3,2,3,2,2,2,2,3,2,3,3,3,3
-"38","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",5,4,4,4,4,5,2,4,1,3,5,5,5,4,5,5,5
-"39","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,5,1
-"40","Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",5,4,4,3,5,5,3,4,5,5,4,3,4,5,4,5,5
-"41","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Lebih dari 5 tahun",3,1,3,4,2,3,2,5,2,3,3,3,3,2,3,1,3
-"42","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,4,4,4,5,5,5,5,4,5,5,5,5,5,5,2
-"43","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",1,3,4,2,2,1,5,2,1,2,4,5,1,2,3,2,4
-"44","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",5,5,5,3,4,5,5,5,5,5,5,5,5,5,5,5,5
-"45","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,2,4,3,2,2,2,2,2,1,4,3,3,2
-"46","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,4,2,4,4,2,4,4,2,4,4,2,4,4,4
-"47","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,2,5,4,5,5,5,5,5,5,4,5,5,5,5
-"48","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,3,3,2,2,2,2,3,4,4,4,4,4,4,4,4
-"49","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,4,4,4,5,5,5,3,2,4,4,4,3,3,5,4,5
-"50","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,4,2,4,2,4,4,4,2,4,4,4
-"51","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",3,3,5,3,5,5,5,3,3,5,5,3,3,5,3,5,5
-"52","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,2,2,4,2,4,3,2,2,4,4,2,4,2,4,4,2
-"53","Perempuan","18 - 25 tahun","Lainnya","Lainnya","1 - 3 tahun",5,4,3,3,3,2,2,2,2,3,2,3,3,3,2,2,3
-"54","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,3,3,3,4,4,4,3,2,2,5,3,3,3,3,3,3
-"55","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",5,3,3,4,3,3,3,3,3,4,3,3,3,5,4,4,4
-"56","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,5,4,5,4,4,1,3,5,5,5,5,5,4,4,5
-"57","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",1,1,5,3,2,1,1,2,1,4,2,2,2,2,2,5,5
-"58","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,4,2,2,2,2,2,2,4,2,3,3,3,4,2
-"59","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,2,3,3,2,3,3,4,5,5,5,5,4,5,4
-"60","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,3,4,5,3,3,3,3,3,3,3,3,4,4,4,4
-"61","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
-"62","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,5,5,3,3,5,5,5,5,5,5,5,5,5,5
-"63","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",1,1,3,5,2,2,1,2,2,2,2,2,2,2,3,2,2
-"64","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,3,4,5,5,5,5,4,4,4,4,4,3,5,4,4
-"65","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,4,4,4,4,2,2,4,3,2,2,3,2,3,2
-"66","Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",1,3,4,3,5,3,3,1,2,4,3,2,3,2,3,3,4
-"67","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",3,2,4,2,1,2,2,3,3,2,3,2,2,2,2,2,2
-"68","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",1,1,2,2,3,1,1,1,1,1,1,2,2,2,2,3,1
-"69","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,1,3,3,2,2,2,2,2,2,2,1,1,2,3,2,2
-"70","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,3,3,2,3,2,3,3,2,4,3,4,4,4,4,4,4
-"71","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,4,4,4,3,4,1,3,1,1,1,1,2,2,2,4,1
-"72","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,5,5,4,5,5,3,3,5,4,3,5,4,3,2,4,4
-"73","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,5,4,3,2,4,3,3,2,4,2,4,4,2,3,4,5
-"74","Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",3,1,3,5,5,5,2,2,1,5,5,3,3,5,5,5,5
-"75","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,4,3,3,2,2,2,2,3,3,2,3,2,2,2,2
-"76","Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,2,2,4,2,2,2,4,2,4,2,2,4,2
-"77","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,4,3,3,4,2,2,1,5,3,2,3,5,2,3,2
-"78","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",5,2,3,2,5,2,2,2,2,5,2,4,3,2,4,4,4
-"79","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",4,4,5,2,3,2,1,2,4,5,3,4,3,5,4,4,5
-"80","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,3,1,3,2,3,2,5,4,5,3,4,4,3,4,4
-"81","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,4,3,2,4,3,3,1,3,3,2,2,2,3,5,1,1
-"82","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,4,5,4,5,5,4,4,3,5,4,2,4,5,4,5,5
-"83","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",5,5,2,4,5,5,4,5,3,5,4,5,5,5,5,5,5
-"84","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,5,4,5,4,2,4,4,3,4,4,4,5,4,4,4
-"85","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,2,3,4,2,2,2,2,2,2,2,2,2,2,2,2,2
-"86","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",2,4,3,1,3,4,2,2,3,4,2,1,1,4,1,5,3
-"87","Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",2,2,5,2,1,1,1,1,1,2,4,2,1,2,2,5,1
-"88","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1
-"89","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,5,4,2,1,1,1,1,4,4,5,4,1,1,5,5
-"90","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",2,2,4,2,3,2,2,2,2,3,2,3,2,2,2,2,2
-"91","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",5,5,4,5,5,5,4,4,4,5,5,5,5,5,4,4,4
-"92","Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,1,4,1,2,1,3,2,2,2,2,2,2,3,2,2,2
-"93","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","6 bulan - 1 tahun",4,4,4,3,4,4,3,4,3,4,3,3,3,4,3,3,3
-"94","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","3 - 5 tahun",3,4,4,5,2,3,3,2,2,4,3,4,3,5,5,3,3
-"95","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,3,3,4,2,3,4,4,4,4,4,3,4,4,4
-"96","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,4,4,3,4,4,1,2,4,4,2,2,3,2,4,4,2
-"97","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,2,3,5,4,5,4,4,4,4,4,4,5,5,4
-"98","Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,4,4,4,1,2,3,4,4,5,4,3,2,3,5
-"99","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",3,4,5,4,5,4,2,3,5,5,4,4,3,3,4,5,4
-"100","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","6 bulan - 1 tahun",1,2,3,3,2,3,2,3,3,3,2,3,3,3,3,3,3
-"101","Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",3,2,3,2,2,4,2,1,2,3,3,3,2,2,4,4,4
-"102","Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","6 bulan - 1 tahun",2,5,5,1,5,5,1,3,5,5,5,5,5,4,2,5,5
-"103","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,5,5,4,4,1,3,3,4,4,4,4,4,4,5,4
-"104","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,5,4,5,5,3,4,2,4,5,4,3,4,2,3,4,1
-"105","Perempuan","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,4,5,4,5,5,5,5,4,4,5
-"106","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,4,4,3,5,5,5,5,2,4,4,4,4,5,4,4,4
-"107","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",4,5,5,5,5,5,3,5,5,4,4,5,4,5,5,5,4
-"108","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,4,5,3,1,2,2,2,2,4,4,4,4,5,5,5
-"109","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,1,5,1,5,5,1,5,5,5,5,5,5,5,5,5
-"110","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",5,1,1,1,1,1,1,1,1,1,5,1,5,1,1,1,1
-"111","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",4,5,3,4,1,2,1,2,2,4,3,4,4,2,2,2,4
-"112","Laki-laki","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,4,3,3,4,3,2,3,3,4,3,2,4,4,3
-"113","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",2,2,4,4,5,2,4,4,2,5,4,5,4,3,5,4,4
-"114","Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","Kurang dari 6 bulan",4,4,4,3,4,4,2,3,2,4,2,3,4,3,3,4,2
-"115","Laki-laki","36 - 45 tahun","Lainnya","Lainnya","6 bulan - 1 tahun",4,2,4,4,4,4,2,2,2,2,4,2,4,2,2,4,2
-"116","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",2,4,4,4,5,4,3,2,4,5,5,4,4,5,4,4,3
-"117","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,1,4,2,3,3,2,2,2,2,2,2,2,2,2,2,2
-"118","Perempuan","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","6 bulan - 1 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,4,2
-"119","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,4,5,5,5,5,2,2,3,5,5,5,5,5,5,5,4
-"120","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",5,5,5,4,3,3,5,5,4,4,3,3,4,4,3,4,4
-"121","Laki-laki","26 - 35 tahun","Industri Kreatif & Media","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,4,2,5,4,5,5,5,5,5,5,5,4
-"122","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",5,3,3,5,4,4,2,4,2,4,5,2,4,2,5,5,3
-"123","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,4,4,4,2,2,3,4,2,4,4,4,4,2,3,4,3
-"124","Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,5,3,5,5,5,2,3,2,4,5,5,5,1,5,5,5
-"125","Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","6 bulan - 1 tahun",3,3,4,4,2,2,3,2,2,3,3,3,2,4,2,4,3
-"126","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,5,5,5,2,2,5,3,5,3,5,5,3,2,3,5
-"127","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",4,4,4,4,4,4,4,3,4,4,4,4,4,4,4,4,4
-"128","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,5,5,5,2,5,5,5,3,5,5,5,5,2,5,5,5
-"129","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,5,4,4,3,1,2,4,3,2,2,4,4,4,4
-"130","Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,3,3,2,5,2,3,4,2,3,4,4,4,4,4,4,4
-"131","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",3,2,4,5,4,2,4,3,4,2,4,2,4,2,4,4,3
-"132","Laki-laki","26 - 35 tahun","Industri Kreatif & Media","Karyawan Tetap","6 bulan - 1 tahun",4,4,3,2,2,4,1,4,2,4,5,4,4,4,5,5,4
-"133","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,3,5,2,5,1,3,4,5,3,4,4,2,2,3
-"134","Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",5,4,4,2,3,3,2,2,2,4,4,2,3,2,2,4,2
-"135","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,5,4,4,4,3,4,4,4,4,3,3
-"136","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",4,3,3,4,3,3,3,3,3,4,4,4,3,4,3,4,4
-"137","Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"138","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,2,2,1,2,1,2,1,1,1,2,1,1,1,1,1,1
-"139","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
-"140","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,3,5,4,5,5,3,4,2,5,5,4,2,3,3,5,2
-"141","Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,2,4,3,2,3,1,1,1,2,3,2,2,1,2,3,3
-"142","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,5,5,5,3,5,3,3,4,5,2,5,5,5,5,5,5
-"143","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",5,4,4,4,4,4,3,2,2,3,3,3,3,3,3,3,3
-"144","Laki-laki","36 - 45 tahun","Lainnya","Lainnya","3 - 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"145","Laki-laki","Di atas 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,3,5,3,1,3,3,3,3,1,3,1,1,1,1,1,1
-"146","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",1,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1
-"147","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","6 bulan - 1 tahun",3,2,5,5,1,3,1,1,1,1,4,2,2,1,1,1,3
-"148","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",2,2,4,2,2,2,2,2,2,3,4,2,2,3,2,3,3
-"149","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3
-"150","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",2,3,3,2,3,2,2,2,2,2,4,2,3,3,4,4,3
-"151","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,2,3,1,1,1,3,1,1,1,1,1,1,1,2,2,1
-"152","Perempuan","18 - 25 tahun","Lainnya","Lainnya","3 - 5 tahun",5,5,5,5,5,3,4,4,2,4,1,5,5,5,4,5,3
-"153","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,3,3,2,3,3,2,1,2,2,2,2,2,2,2,2,2
-"154","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,3,4,4,2,4,2,2,3,3,3,3,3,2,2,4
-"155","Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,4,4,2,3,5,2,2,2,3,5,2,4,3,3,3,4
-"156","Laki-laki","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,4,2,4,5,2,2,3,3,3,2,2,2,3,3,3,3
-"157","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Lebih dari 5 tahun",1,1,5,1,1,1,5,1,2,2,1,1,1,1,1,1,1
-"158","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,4,2,2,2,2,2,4,4,2,4,4,4,4,2
-"159","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","Kurang dari 6 bulan",4,2,5,2,1,2,3,1,2,5,4,4,2,3,4,4,2
-"160","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,4,5,4,5,5,5,5,5,5,5
-"161","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",2,3,4,4,5,4,2,1,3,4,3,3,2,4,4,4,4
-"162","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,3,3,3,3,2,2,2,2,3,2,3,3,3,3,2
-"163","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","3 - 5 tahun",4,4,2,1,3,3,1,2,5,3,3,2,3,2,3,2,2
-"164","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,4,4,4,3,3,1,1,3,4,4,3,3,4,3
-"165","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","Lebih dari 5 tahun",4,4,4,2,2,2,2,2,4,2,2,2,3,2,2,4,2
-"166","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,2,4,2,2,2,3,2,4,4,3,2,2,2,2,2,2
-"167","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",2,2,5,3,2,2,1,2,1,1,1,2,1,3,2,3,1
-"168","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,2,4,5,4,1,2,2,2,3,3,1,2,2,3,2,2
-"169","Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Kurang dari 6 bulan",3,3,2,1,4,2,2,2,1,3,3,2,2,2,2,2,2
-"170","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",4,3,5,5,5,5,4,1,2,2,5,1,1,1,1,1,1
-"171","Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",3,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5,5
-"172","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,1,4,1,1,1,3,1,2,3,2,2,2,1,3,2,3
-"173","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,3,2,4,4,4,4,2,2,3,4,4,4,2,2,4,4
-"174","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Lainnya","3 - 5 tahun",5,3,3,3,3,5,1,1,1,3,4,3,3,5,3,3,3
-"175","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,4,3,2,3,2,1,2,2,3,2,3,4,3,4,3,3
-"176","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",2,2,5,1,2,1,1,1,1,1,4,1,1,1,1,3,2
-"177","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,3,4,2,2,2,4,1,3,2,4,2,2,4,2,3,2
-"178","Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,4,4,5,5,4,3,2,2,3,3,3,4,3,3,4,3
-"179","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,3,5,1,3,4,4,2,5,3,3,4,4,2,2,2,3
-"180","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,2,2,3,2,2,2,2,2,2,2,2,2,2
-"181","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,3,3,3,2,3,1,3,2,2,1,1,1,2,2,2
-"182","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"183","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,3,4,1,2,2,2,2,1,2,2,3,2,2,2,2,2
-"184","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,3,5,5,5,3,5,5,3,5,5,5,5,5,5,5,5
-"185","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,3,5,1,4,1,2,1,5,5,5,2,1,4,5,5,2
-"186","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Lainnya","Kurang dari 6 bulan",4,3,4,5,3,5,2,4,3,5,5,4,4,4,3,5,5
-"187","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,3,5,3,4,4,3,1,2,5,2,3,2,3,3,3,2
-"188","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","Kurang dari 6 bulan",5,3,4,4,4,4,4,3,4,4,4,5,4,5,5,4,5
-"189","Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Tetap","6 bulan - 1 tahun",3,3,2,3,1,3,3,2,3,1,3,1,4,1,3,1,3
-"190","Perempuan","18 - 25 tahun","Industri Kreatif & Media","Lainnya","1 - 3 tahun",3,5,4,5,3,1,5,2,1,4,5,1,3,5,5,5,1
-"191","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","Kurang dari 6 bulan",5,3,2,4,2,2,3,3,3,1,4,3,2,4,5,5,3
-"192","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,3,4,5,3,2,2,3,2,2,4,4,5,2,3,3,3
-"193","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","3 - 5 tahun",5,5,5,5,5,5,4,5,5,5,4,5,5,5,5,5,5
-"194","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,4,5,5,2,2,1,1,1,2,2,2,2,3,2,2,2
-"195","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,3,4,2,2,1,4,2,1,2,1,1,1,2,1,1,1
-"196","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,3,3,4,5,4,3,2,4,5,5,2,5,5,5,5,3
-"197","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",4,4,5,5,5,5,3,3,5,5,5,5,5,5,5,5,4
-"198","Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",3,3,4,2,5,5,3,2,1,2,2,1,2,2,4,5,2
-"199","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,1,4,2,1,4,3,3,1,1,1,2,3,1,2,1,2
-"200","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,2,3,5,5,5,4,4,4,4,2,3,5,1,2,3
-"201","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",5,5,5,4,5,1,4,2,3,5,4,4,5,5,3,2,4
-"202","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,4,4,5,5,5,4,5,5,4,5,5,5,5
-"203","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",3,4,4,4,4,4,3,3,4,4,5,4,4,5,3,4,4
-"204","Perempuan","26 - 35 tahun","Industri Kreatif & Media","Karyawan Kontrak","6 bulan - 1 tahun",4,4,5,4,5,5,4,4,4,5,4,5,4,4,5,4,4
-"205","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","6 bulan - 1 tahun",5,2,5,1,1,1,3,1,1,1,4,1,5,3,1,3,5
-"206","Perempuan","Di atas 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,5,3,4,3,1,1,1,1,1,1,1,3,3,1
-"207","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Lainnya","6 bulan - 1 tahun",4,5,5,5,5,5,3,1,5,5,5,5,5,5,5,5,5
-"208","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,3,3,5,5,3,3,3,3,3,3,3,3,3,3,3,3
-"209","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,2,4,3,4,2,3,2,2,4,3,2,2,4,4,3,3
-"210","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,5,4,3,2,1,2,1,2,4,2,4,4,4,4,2
-"211","Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",5,5,4,5,5,5,5,5,3,5,5,5,5,3,5,5,5
-"212","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,3,2,4,2,3,2,3,4,2,1,2,3,2,3,3
-"213","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",3,2,4,4,4,2,1,3,2,3,3,2,2,2,2,4,3
-"214","Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,2,3,2,2,2,3,2,3,3,3,2,2,2,3,3,2
-"215","Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,2,3,2,2,4,2,3,2,3,5,2,2,2,2,3,3
-"216","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,4,4,3,4,2,3,4,3,3,4,4,4,4,3
-"217","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,1,5,5,3,5,3,3,5,5,3,5,5,5,5,5
-"218","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,5,5,5,5,2,3,4,5,4,3,3,5,5,5,5
-"219","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,4,4,1,5,5,3,3,3,4,4,3,2,3,3,3,3
-"220","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,4,4,5,2,3,1,1,2,4,3,2,3,5,1,2,2
-"221","Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,2,5,3,4,5,4,3,5,4,4,5,5,5,3
-"222","Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,5,5,4,4,5,5,3,5,5,3,5,5,5,4,5,5
-"223","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,4,5,3,3,4,4,3,2,3,4,3,2,2,2,5
-"224","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","3 - 5 tahun",4,4,3,5,3,3,3,2,2,3,4,3,3,2,2,3,3
-"225","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",4,2,5,5,5,5,5,4,2,5,5,5,5,5,5,5,5
-"226","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,5,3,4,5,5,2,5,4,4,3,4,4,5,5,3,5
-"227","Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,4,3,4,3,3,3,3,3,3,3,3,3,4,4
-"228","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,1,3,4,3,1,3,2,2,3,3,2,2,4,3,3,3
-"229","Perempuan","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",3,1,4,2,3,4,2,2,2,4,4,3,3,2,3,3,4
-"230","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,5,4,3,3,2,2,3,4,3,4,4,4,4,4
-"231","Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",2,5,3,5,5,3,5,2,2,3,2,4,2,3,2,4,5
-"232","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,2,4,2,2,3,4,4,2,4,3,3,4,2,4,4,2
-"233","Perempuan","26 - 35 tahun","Industri Kreatif & Media","Karyawan Kontrak","1 - 3 tahun",5,5,5,5,2,4,3,3,4,5,5,4,4,3,5,5,5
-"234","Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,2,2,3,2,2,2,1,1,1,1,1,2,2,3,2
-"235","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,3,2,2,2,2,2,1,3,3,3,2,2,2,3
-"236","Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",3,1,4,3,4,3,4,3,1,2,5,3,1,2,5,5,3
-"237","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,1,2,4,1,2,1,3,1,3,1,2,2,2,3
-"238","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,1,4,1,2,1,1,1,1,4,2,2,2,2,2,4,2
-"239","Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,3,5,2,2,3,1,3,1,2,2,2,2,2,1,1,1
-"240","Perempuan","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",5,3,1,5,4,1,2,1,1,4,4,2,4,2,2,5,2
-"241","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,3,2,5,4,5,2,5,2,4,5,3,5,2,3,5,5
-"242","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,5,5,5,2,4,4,2,4,5,4,2,4,2,4,5,1
-"243","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,4,2,5,5,4,5,5,4,5,5,5,5,5,5,5,5
-"244","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,2,2,3,2,1,2,2,2,3,2,2,2,2,3,3,2
-"245","Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","3 - 5 tahun",3,3,5,5,5,5,3,5,5,5,5,5,5,5,5,5,5
-"246","Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","3 - 5 tahun",5,5,5,5,5,5,3,4,5,5,5,5,4,5,4,5,5
-"247","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,5,5,1,1,1,1,1,1,5,1,1,1,5,5,1
-"248","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,2,4,1,2,1,1,2,2,2,2,3,3,3,2
-"249","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,2,3,3,2,3,3,1,1,1,1,1,1,2,1,3,1
-"250","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,5,5,4,5,2,3,3,5,4,4,4,5,4,4,5
-"251","Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,1,1,1,1,1,1,1,4,3,2,2,2,2,4
-"252","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,4,4,3,1,4,3,5,3,2,1,2,1,2,3,4,2
-"253","Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,3,4,5,2,4,4,2,4,3,4,2,2,2,2,3,2
-"254","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","3 - 5 tahun",4,2,2,1,5,2,2,1,1,3,1,3,1,5,1,2,3
-"255","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",1,1,5,1,1,5,1,1,1,1,1,1,1,1,1,1,1
-"256","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Lainnya","6 bulan - 1 tahun",4,4,5,2,1,2,3,4,4,4,4,4,2,4,4,5,5
-"257","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,2,4,5,3,5,5,3,5,4,4,3,3,1,3,4,4
-"258","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",3,1,3,2,1,2,1,1,1,3,3,1,2,2,4,4,3
-"259","Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Kontrak","Kurang dari 6 bulan",5,5,4,2,4,4,4,2,2,4,4,4,5,4,5,5,4
-"260","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,2,2,3,2,2,1,2,4,4,4,4,4,4,4,4
-"261","Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",4,5,4,4,5,4,1,2,3,3,4,3,3,3,4,4,4
-"262","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,3,4,3,3,1,3,3,3,4,5,3,3,4,3,5,4
-"263","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,3,4,2,5,4,3,4,3,4,4,4,4,4,5,4,4
-"264","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,3,4,1,3,2,2,2,2,4,2,2,1,3,2,2,2
-"265","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,4,5,3,4,5,5,4,5,5,4,4,5,5,5,4
-"266","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,1,4,3,1,2,2,1,1,2,2,1,2,2,2,2,2
-"267","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,5,5,3,3,3,4,3,4,3,3,3,3,3,3,3
-"268","Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,4,5,3,4,5,3,4,4,5,5,4,3,3,4,4,4
-"269","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,3,4,3,3,4,4,4,3,3,4,3,4,5,4
-"270","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,4,2,3,2,4,2,3,2,2,2,3,2,2,2,2
-"271","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",5,4,5,5,3,3,3,4,3,4,4,5,4,2,4,4,5
-"272","Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",4,5,5,3,4,2,2,2,1,2,2,2,4,2,4,2,2
-"273","Laki-laki","36 - 45 tahun","Industri Kreatif & Media","Lainnya","Lebih dari 5 tahun",3,2,3,3,3,2,3,3,2,3,3,3,3,3,3,3,2
-"274","Perempuan","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,5,3,2,5,2,2,3,3,3,3,4,1,4,5,4,5
-"275","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,4,2,2,2,3,1,2,2,3,4,4,4,4,4,2
-"276","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,4,2,2,1,1,1,1,5,2,2,2,4,2,5,2
-"277","Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",5,5,4,3,3,3,3,5,3,3,3,3,4,3,3,3,3
-"278","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,5,4,1,3,3,2,3,4,5,5,2,5,4,5,4,4
-"279","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,2,4,4,4,4,3,2,4,4,4,4,4,4,4,4,2
-"280","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"281","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,5,5,5,5,5,4,5,5,5,5,5,5,5,5
-"282","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,4,2,2,2,1,2,3,4,2,3,2,2,2,2
-"283","Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,1,2,2,4,4,4
-"284","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",4,3,4,5,4,4,4,2,3,5,3,2,3,3,5,5,3
-"285","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,5,5,1,5,5,3,4,5,4,4,3,4,5,5,5,3
-"286","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,3,3,5,3,5,5,2,2,5,5,3,5,1,5,4,2
-"287","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5,5
-"288","Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"289","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,4,4,2,4,4,3,5,4,3,3,4,2,3,4,5
-"290","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,3,1,4,4,4,4,3,4,5,4,5,4,3,5,4
-"291","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",5,5,4,4,4,2,3,3,3,4,4,3,5,3,4,4,5
-"292","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,4,4,5,1,3,2,3,2,4,5,4,4,3,5,4,5
-"293","Laki-laki","26 - 35 tahun","BUMN / BUMD","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"294","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,5,5,5,5,4,5,2,5,5,5,5,5,5,5,5,5
-"295","Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"296","Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,4,3,4,5,3,2,2,2,5,5,3,4,4,3,3,3
-"297","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,3,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1
-"298","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Lainnya","Lebih dari 5 tahun",5,2,4,2,4,2,4,2,2,2,2,2,2,2,2,2,2
-"299","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,4,5,3,4,5,4,4,3,4,4,4,4,3,4,4,3
-"300","Perempuan","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,3,3,3,3,5,4,2,2,3,5,2,3,3,5,5,4
-"301","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,2,5,1,2,2,4,2,2,3,4,3,4,4,3,4,4
-"302","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1
-"303","Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,3,2,3,1,1,3,2,2,2,3,3,3,1
-"304","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,5,2,2,1,1,1,1,5,1,1,1,5,5,1,1
-"305","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,5,1,1,1,1,1,1,1,1,1,1,1,1,1
-"306","Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,2,4,4,4,3,1,2,2,2,2,2,3,3,3,4,3
-"307","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","1 - 3 tahun",3,4,3,2,3,4,4,3,2,2,3,2,3,3,4,4,3
-"308","Perempuan","18 - 25 tahun","Lainnya","Lainnya","1 - 3 tahun",4,5,4,1,5,4,3,1,5,2,2,2,4,5,2,2,2
-"309","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,3,3,4,5,1,3,2,3,1,3,3,3,3,5,3,4
-"310","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,1,4,4,3,2,2,2,2,1,2,2,2,2,4,4,3
-"311","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Lebih dari 5 tahun",4,4,3,5,4,4,5,5,2,4,3,4,4,3,5,5,3
-"312","Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,1,2,2,2,1,2,2,2,2,2,1,2,2,1
-"313","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",3,3,4,2,4,2,2,2,1,2,3,1,3,2,2,3,3
-"314","Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,2,2,3,4,4,2,5,2,4,2,2,3,2,2,4,2
-"315","Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",5,1,3,5,3,3,4,4,3,5,4,3,4,3,4,4,4
-"316","Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Lainnya","Lebih dari 5 tahun",4,4,4,3,4,4,3,1,2,2,3,1,2,3,3,3,2
-"317","Laki-laki","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"318","Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",4,3,4,4,4,4,4,4,3,4,4,4,4,3,4,4,4
-"319","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","Kurang dari 6 bulan",2,4,3,4,4,4,5,2,3,2,2,2,4,3,4,4,2
-"320","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,5,5,1,5,5,5,1,5,5,1,1,1,5,5,1,3
-"321","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",5,5,4,4,5,5,5,5,5,5,4,4,5,5,5,5,4
-"322","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,3,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5
-"323","Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,2,5,2,2,3,1,1,1,1,3,2,1,3,1,3,1
-"324","Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,3,2,2,2,2,2,2,2,2,2,2,2,2
-"325","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","3 - 5 tahun",4,3,3,1,3,2,4,1,2,2,4,2,2,4,2,4,2
-"326","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,4,4,5,3,4,3,4,5,4,4,5,5,4,5,5,4
-"327","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,2,5,3,3,3,3,4,3,3,2,3,4,2,4
-"328","Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,3,3,1,2,2,2,2,2,2,2,2,2,2
-"329","Perempuan","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,2,3,2,4,2,2,2,2,2,2,3,2,2,2
-"330","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,1,3,4,5,1,2,1,3,5,5,2,1,1,1,1,2
-"331","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,1,1,1,1,1,1,1,2,2,3,1,2,2,2,2,2
-"332","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,2,3,2,1,1,2,2,1,3,2,2,2,1
-"333","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,2,4,5,4,4,4,5,5,5,5,5,5,5,5,5
-"334","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,3,2,4,3,4,3,4,5,4,4,3,4,5,4
-"335","Laki-laki","18 - 25 tahun","Lainnya","Lainnya","Kurang dari 6 bulan",5,5,4,5,3,3,4,3,3,3,3,3,3,3,3,3,3
-"336","Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,2,5,2,3,3,4,4,3,3,3,3,3,3,3
-"337","Perempuan","26 - 35 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"338","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,1,4,4,4,5,2,2,1,4,5,4,4,3,5,5,4
-"339","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Kurang dari 6 bulan",4,5,4,1,4,5,5,4,3,1,5,5,4,2,5,5,4
-"340","Perempuan","26 - 35 tahun","Lainnya","Karyawan Kontrak","Lebih dari 5 tahun",5,5,5,2,3,2,3,2,1,2,2,2,2,2,2,2,2
-"341","Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,1,4,2,2,5,1,1,1,1,1,1,1,2,2,2,2
-"342","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,2,4,3,4,2,2,2,2,3,3,3,3,3,3,4,4
-"343","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,2,3,5,2,3,5,4,3,4,3,3,2,4,5
-"344","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,5,4,4,4,4,4,3,4,4,4,4,4,4,4,4
-"345","Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,3,2,1,2,4,1,1,1,1,1,1,1,4,4,1
-"346","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,4,4,4,2,4,3,4,3,3,3,4,4,3,4,4,4
-"347","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
-"348","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,3,3,4,4,4,2,3,3,2,3,2,2,2,4,4,3
-"349","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,2,4,4,2,2,2,2,2,4,2,1,1,2,3,2
-"350","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,4,4,4,5,2,2,2,2,2,4,2,2,2,2,2,1
-"351","Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,4,2,3,4,3,2,2,3,3,2,3,4,3,4,2
-"352","Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",2,4,4,3,3,3,2,2,3,4,3,4,4,2,4,4,5
-"353","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,5,2,2,1,1,2,1,4,2,1,1,5,2,2,2
-"354","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,2,3,2,4,2,4,5,4,2,2,2,4,4,4
-"355","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,5,4,2,4,2,4,2,2,2,2,2,2,2
-"356","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,4,4,4,5,3,3,4,4,5,5,5,3,3,3,3
-"357","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"358","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",5,5,1,5,5,5,5,3,5,5,5,5,5,5,5,5,5
-"359","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,4,5,3,4,5,3,5,5,5,4,4,5,5,5,5,3
-"360","Perempuan","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,1,1,1,1,1,3,1,1,1,3,3,3,1,1,3,3
-"361","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,2,4,2,2,1,2,1,1,2,4,2,3,3,2,3,2
-"362","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,4,1,5,5,5,2,4,5,5,5,5,5,5,5,5,5
-"363","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,2,4,4,2,2,2,2,1,3,2,2,2,2,2,2,2
-"364","Laki-laki","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,5,4,5,5,5,5,5,5,5,5
-"365","Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
-"366","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,2,2,2,3,2,3,5,3,3,5,2,2,3,2
-"367","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",1,2,2,1,2,2,2,2,2,2,1,1,1,1,2,2,2
-"368","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,3,3,3,3,2,3,2,2,2,2,2,2,3,3
-"369","Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",2,4,4,1,2,4,2,1,3,4,2,3,2,3,2,2,4
-"370","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,4,4,2,5,5,2,5,4,5,5,5,5,2,5,5,4
-"371","Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,4,5,2,1,1,2,2,2,2,2,3,2,2,2,2
-"372","Perempuan","36 - 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
-"373","Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,2,2,3,2,2,2,2,3,3,3,4,4,3
-"374","Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,5,4,4,4,5,4,3,3,5,4,4,5,4,4
-"375","Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
-"376","Laki-laki","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,3,5,1,1,3,1,3,1,5,1,1,1,5,5,5,1
-"377","Perempuan","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,2,3,4,4,2,1,4,2,2,2,3,4,2,2
-"378","Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,1,5,1,1,5,1,1,1,1,1,3,1,1,1,1,1
-"379","Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,3,3,4,4,3,3,2,3,2,3,2,3,3,2
-"380","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,3,4,3,3,3,3,2,3,3,3,2,3,3,3,4,3
-"381","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,4,4,4,5,3,3,4,3,4,4,4,4,4,4,4,4
-"382","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",5,5,5,2,2,2,1,1,1,1,1,1,2,2,2,2,2
-"383","Perempuan","Di atas 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,5,5,5,5,2,1,3,1,1,5,1,2,5,3,5,5
-"384","Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","6 bulan - 1 tahun",4,2,3,2,5,4,1,3,2,5,3,5,2,2,2,3,4
-"385","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Lainnya","Kurang dari 6 bulan",4,2,4,2,3,3,5,2,3,4,4,2,4,1,4,4,4
-"386","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",3,2,3,4,2,2,2,2,2,2,2,3,3,3,2,3,2
-"387","Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,4,5,5,5,4,5,5,5,4,5
-"388","Laki-laki","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","1 - 3 tahun",1,1,5,5,3,5,5,5,5,5,5,5,3,5,5,5,5
-"389","Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
-"390","Laki-laki","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","3 - 5 tahun",3,3,4,4,3,3,2,2,2,4,3,3,3,3,3,4,3
-"391","Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,3,4,4,4,4,3,4,4,4,4,3
-"392","Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Kontrak","6 bulan - 1 tahun",4,2,4,4,3,2,2,2,2,4,4,3,4,3,3,4,3
-"393","Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,3,4,3,3,2,3,3,3,3,3,4,3,3,4,3
-"394","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,3,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3
-"395","Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,3,4,3,3,3,4,4,3,4,3,4,4,3
-"396","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3
-"397","Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,4,4,4,5,3,3,2,2,3,4,4,4,4,4,4
-"398","Laki-laki","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,4,5,2,5,2,1,2,2,5,5,5,5,5,4,5,5
-"399","Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,2,5,3,3,2,2,2,2,2,2,2,2,2,2,2,2
-"400","Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,2,3,4,4,4,2,2,2,2,4,4,4,2,4,4,4
-"401","Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,3,5,2,4,5,4,2,4,5,4,4,2,4,4,3
-"402","Laki-laki","36 - 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,5,1,5,5,5,5,1,1,1,5,5,5,5,5,5,5
-"403","Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",2,4,5,4,2,2,3,2,2,3,2,2,2,1,2,3,4
-"404","Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,4,2,2,1,2,2,2,4,4,3,4,5,4,4,3
-"405","Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,5,3,5,5,1,3,1,5,5,5,5,5,5,5,5
-"406","Laki-laki","36 - 45 tahun","Industri Kreatif & Media","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,1,2,2,2,1,1,2,2,2,2,2,2,2
-"407","Laki-laki","26 - 35 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+"Jenis.Kelamin","Rentang.Usia","Sektor.Industri","Status.Kepegawaian","Masa.Kerja","Saya hanya menyelesaikan tugas sesuai instruksi.","Saya merasa pekerjaan saya sekarang hanya rutinitas yang harus dijalani.","Saya mempertimbangkan apakah usaha tambahan yang saya berikan sepadan dengan hasil atau manfaat yang saya terima.","Saya berhenti bekerja tepat pada jam pulang tanpa memperpanjang waktu kerja secara sukarela.","Saya merasa perusahaan lebih menuntut loyalitas daripada memberi timbal balik.","Saya tidak berusaha mengejar peluang atau tanggung jawab baru di pekerjaan ini.","Saya membatasi percakapan non-formal dengan atasan dan rekan kerja.","Saya menyelesaikan pekerjaan secukupnya tanpa berusaha membuat hasilnya lebih baik dari standar yang diminta.","Saya tidak lagi merasa memiliki ikatan emosional dengan pekerjaan saya.","Jika usaha tambahan tidak memberikan hasil atau benefit yang sebanding, motivasi saya untuk memberi lebih menurun.","Saya menganggap pekerjaan di luar kontrak kerja bukan bagian tanggung jawab saya.","Saya merasa cukup bekerja seperlunya ketika melihat rekan kerja saya melakukan hal yang sama.","Saya menyelesaikan pekerjaan sebatas tuntutan kontrak kerja sesuai dengan arahan atasan saya.","Saya kehilangan keinginan berkontribusi lebih karena janji perusahaan tidak dipenuhi.","Saya tidak lagi menawarkan diri untuk membantu pekerjaan di luar tanggung jawab formal saya.","Saya tidak mengambil pekerjaan tambahan di luar tanggung jawab formal saya ketika atasan saya tidak mewajibkannya.","Saya menjadi kurang tertarik untuk melakukan pekerjaan tambahan ketika rekan kerja saya juga menunjukkan hal yang sama."
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,4,2,3,2,2,2,3,3,2,2,2,3,4,2,4
+"Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,2,2,3,4,4,4,2,4,4,4,2,4,4,4,4
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,5,3,2,5,3,2,2,2,3,3,2,2,5,3,3,2
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",2,4,5,4,5,5,5,5,5,5,5,5,4,5,5,5,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,5,2,5,4,4,4,1,3,2,5,5,2,4,5,4,4
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,4,3,3,2,3,2,3,3,3,2,3,3,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,2,2,3,2,2,2,3,2,2,2,3,3,4,2
+"Laki-laki","26 - 35 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,4,2,2,3,4,1,5,4,2,4,5,1,4,4,5,5
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",5,5,1,4,5,5,2,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,5,1,1,1,3,1,1,2,2,1,1,2,2,2,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,1,2,2,2,2,2,1,2,4,1
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,5,2,2,2,2,2,1,1,2,1,2,2,1,1,1
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,2,2,2,1,2,2,4,2,3,2,4,4,4
+"Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,4,4,2,1,2,1,1,2,4,2,2,2,2,4,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,2,5,4,3,2,2,1,4,4,2,1,3,2,1,1,1
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,3,4,3,3,4,2,4,2,3,3,4,3,2,3,3,3
+"Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",1,3,4,1,2,1,2,1,1,1,3,1,2,1,3,4,3
+"Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,2,1,1,1,1,1,4,1,1,4,2,1,2,2
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,4,4,4,5,3,3,3,3,3,3,3,4,4,4,4
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,5,5,4,5,1,5,2,2,2,4,2,4,5,4,4,4
+"Perempuan","26 - 35 tahun","Lainnya","Lainnya","Kurang dari 6 bulan",1,1,4,5,4,3,5,1,3,3,3,1,1,3,5,5,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Laki-laki","Di atas 45 tahun","Pendidikan / Akademisi","Lainnya","Lebih dari 5 tahun",4,4,4,4,3,3,2,2,1,4,4,2,4,5,5,4,5
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,1,2,2,2,2,2,3,3,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",2,5,5,2,2,5,2,4,4,3,4,4,4,5,5,4,3
+"Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",5,3,4,4,5,2,2,2,4,2,5,2,4,4,3,5,2
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",2,3,1,2,2,2,1,4,3,3,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,3,2,3,1,1,4,5,1,4,4,4,5,4
+"Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,1,5,2,1,1,5,1,1,1,2,1,1,1,1,1,1
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,2,4,4,2,4,2,4,4,4,4,4,4,4,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,5,4,5,4,5,4,5,4,5,4,5,5,4,5,4
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,1,3,4,3,3,1,3,3,2,2,2,3,4,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",5,5,5,4,5,5,4,5,4,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","3 - 5 tahun",5,5,3,5,3,1,1,1,3,3,1,1,5,2,1,5,3
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",2,4,4,4,3,2,3,2,2,2,2,3,2,3,3,3,3
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",5,4,4,4,4,5,2,4,1,3,5,5,5,4,5,5,5
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",1,1,1,1,1,3,1,1,1,1,1,1,1,1,1,5,1
+"Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",5,4,4,3,5,5,3,4,5,5,4,3,4,5,4,5,5
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Lebih dari 5 tahun",3,1,3,4,2,3,2,5,2,3,3,3,3,2,3,1,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,4,4,4,5,5,5,5,4,5,5,5,5,5,5,2
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",1,3,4,2,2,1,5,2,1,2,4,5,1,2,3,2,4
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",5,5,5,3,4,5,5,5,5,5,5,5,5,5,5,5,5
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,2,4,3,2,2,2,2,2,1,4,3,3,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,4,2,4,4,2,4,4,2,4,4,2,4,4,4
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,2,5,4,5,5,5,5,5,5,4,5,5,5,5
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,3,3,2,2,2,2,3,4,4,4,4,4,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,4,4,4,5,5,5,3,2,4,4,4,3,3,5,4,5
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,4,2,4,2,4,4,4,2,4,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",3,3,5,3,5,5,5,3,3,5,5,3,3,5,3,5,5
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,2,2,4,2,4,3,2,2,4,4,2,4,2,4,4,2
+"Perempuan","18 - 25 tahun","Lainnya","Lainnya","1 - 3 tahun",5,4,3,3,3,2,2,2,2,3,2,3,3,3,2,2,3
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,3,3,3,4,4,4,3,2,2,5,3,3,3,3,3,3
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",5,3,3,4,3,3,3,3,3,4,3,3,3,5,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,5,4,5,4,4,1,3,5,5,5,5,5,4,4,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",1,1,5,3,2,1,1,2,1,4,2,2,2,2,2,5,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,4,2,2,2,2,2,2,4,2,3,3,3,4,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,2,3,3,2,3,3,4,5,5,5,5,4,5,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,3,4,5,3,3,3,3,3,3,3,3,4,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,5,5,3,3,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",1,1,3,5,2,2,1,2,2,2,2,2,2,2,3,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,3,4,5,5,5,5,4,4,4,4,4,3,5,4,4
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,4,4,4,4,2,2,4,3,2,2,3,2,3,2
+"Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",1,3,4,3,5,3,3,1,2,4,3,2,3,2,3,3,4
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",3,2,4,2,1,2,2,3,3,2,3,2,2,2,2,2,2
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",1,1,2,2,3,1,1,1,1,1,1,2,2,2,2,3,1
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,1,3,3,2,2,2,2,2,2,2,1,1,2,3,2,2
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,3,3,2,3,2,3,3,2,4,3,4,4,4,4,4,4
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,4,4,4,3,4,1,3,1,1,1,1,2,2,2,4,1
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,5,5,4,5,5,3,3,5,4,3,5,4,3,2,4,4
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,5,4,3,2,4,3,3,2,4,2,4,4,2,3,4,5
+"Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",3,1,3,5,5,5,2,2,1,5,5,3,3,5,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,4,3,3,2,2,2,2,3,3,2,3,2,2,2,2
+"Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,2,2,4,2,2,2,4,2,4,2,2,4,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,4,3,3,4,2,2,1,5,3,2,3,5,2,3,2
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",5,2,3,2,5,2,2,2,2,5,2,4,3,2,4,4,4
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",4,4,5,2,3,2,1,2,4,5,3,4,3,5,4,4,5
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,3,1,3,2,3,2,5,4,5,3,4,4,3,4,4
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,4,3,2,4,3,3,1,3,3,2,2,2,3,5,1,1
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,4,5,4,5,5,4,4,3,5,4,2,4,5,4,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",5,5,2,4,5,5,4,5,3,5,4,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,5,4,5,4,2,4,4,3,4,4,4,5,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,2,3,4,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",2,4,3,1,3,4,2,2,3,4,2,1,1,4,1,5,3
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",2,2,5,2,1,1,1,1,1,2,4,2,1,2,2,5,1
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","6 bulan - 1 tahun",1,1,1,1,1,1,4,1,1,1,1,1,1,1,1,1,1
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,5,4,2,1,1,1,1,4,4,5,4,1,1,5,5
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",2,2,4,2,3,2,2,2,2,3,2,3,2,2,2,2,2
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",5,5,4,5,5,5,4,4,4,5,5,5,5,5,4,4,4
+"Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,1,4,1,2,1,3,2,2,2,2,2,2,3,2,2,2
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","6 bulan - 1 tahun",4,4,4,3,4,4,3,4,3,4,3,3,3,4,3,3,3
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","3 - 5 tahun",3,4,4,5,2,3,3,2,2,4,3,4,3,5,5,3,3
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,3,3,4,2,3,4,4,4,4,4,3,4,4,4
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,4,4,3,4,4,1,2,4,4,2,2,3,2,4,4,2
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,2,3,5,4,5,4,4,4,4,4,4,5,5,4
+"Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,4,4,4,1,2,3,4,4,5,4,3,2,3,5
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",3,4,5,4,5,4,2,3,5,5,4,4,3,3,4,5,4
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","6 bulan - 1 tahun",1,2,3,3,2,3,2,3,3,3,2,3,3,3,3,3,3
+"Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",3,2,3,2,2,4,2,1,2,3,3,3,2,2,4,4,4
+"Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","6 bulan - 1 tahun",2,5,5,1,5,5,1,3,5,5,5,5,5,4,2,5,5
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,5,5,4,4,1,3,3,4,4,4,4,4,4,5,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,5,4,5,5,3,4,2,4,5,4,3,4,2,3,4,1
+"Perempuan","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,4,5,4,5,5,5,5,4,4,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,4,4,3,5,5,5,5,2,4,4,4,4,5,4,4,4
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",4,5,5,5,5,5,3,5,5,4,4,5,4,5,5,5,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,5,4,5,3,1,2,2,2,2,4,4,4,4,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,1,5,1,5,5,1,5,5,5,5,5,5,5,5,5
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",5,1,1,1,1,1,1,1,1,1,5,1,5,1,1,1,1
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",4,5,3,4,1,2,1,2,2,4,3,4,4,2,2,2,4
+"Laki-laki","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,4,3,3,4,3,2,3,3,4,3,2,4,4,3
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",2,2,4,4,5,2,4,4,2,5,4,5,4,3,5,4,4
+"Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","Kurang dari 6 bulan",4,4,4,3,4,4,2,3,2,4,2,3,4,3,3,4,2
+"Laki-laki","36 - 45 tahun","Lainnya","Lainnya","6 bulan - 1 tahun",4,2,4,4,4,4,2,2,2,2,4,2,4,2,2,4,2
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",2,4,4,4,5,4,3,2,4,5,5,4,4,5,4,4,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,1,4,2,3,3,2,2,2,2,2,2,2,2,2,2,2
+"Perempuan","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","6 bulan - 1 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,4,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,4,5,5,5,5,2,2,3,5,5,5,5,5,5,5,4
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",5,5,5,4,3,3,5,5,4,4,3,3,4,4,3,4,4
+"Laki-laki","26 - 35 tahun","Industri Kreatif & Media","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,4,2,5,4,5,5,5,5,5,5,5,4
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",5,3,3,5,4,4,2,4,2,4,5,2,4,2,5,5,3
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,4,4,4,2,2,3,4,2,4,4,4,4,2,3,4,3
+"Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,5,3,5,5,5,2,3,2,4,5,5,5,1,5,5,5
+"Perempuan","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","6 bulan - 1 tahun",3,3,4,4,2,2,3,2,2,3,3,3,2,4,2,4,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,5,5,5,2,2,5,3,5,3,5,5,3,2,3,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",4,4,4,4,4,4,4,3,4,4,4,4,4,4,4,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,5,5,5,2,5,5,5,3,5,5,5,5,2,5,5,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,5,4,4,3,1,2,4,3,2,2,4,4,4,4
+"Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,3,3,2,5,2,3,4,2,3,4,4,4,4,4,4,4
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",3,2,4,5,4,2,4,3,4,2,4,2,4,2,4,4,3
+"Laki-laki","26 - 35 tahun","Industri Kreatif & Media","Karyawan Tetap","6 bulan - 1 tahun",4,4,3,2,2,4,1,4,2,4,5,4,4,4,5,5,4
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,3,5,2,5,1,3,4,5,3,4,4,2,2,3
+"Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","6 bulan - 1 tahun",5,4,4,2,3,3,2,2,2,4,4,2,3,2,2,4,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,5,4,4,4,3,4,4,4,4,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",4,3,3,4,3,3,3,3,3,4,4,4,3,4,3,4,4
+"Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,2,2,1,2,1,2,1,1,1,2,1,1,1,1,1,1
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,3,5,4,5,5,3,4,2,5,5,4,2,3,3,5,2
+"Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,2,4,3,2,3,1,1,1,2,3,2,2,1,2,3,3
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,5,5,5,3,5,3,3,4,5,2,5,5,5,5,5,5
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",5,4,4,4,4,4,3,2,2,3,3,3,3,3,3,3,3
+"Laki-laki","36 - 45 tahun","Lainnya","Lainnya","3 - 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","Di atas 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,3,5,3,1,3,3,3,3,1,3,1,1,1,1,1,1
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","1 - 3 tahun",1,2,2,2,2,2,1,1,1,1,1,1,1,1,1,1,1
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","6 bulan - 1 tahun",3,2,5,5,1,3,1,1,1,1,4,2,2,1,1,1,3
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",2,2,4,2,2,2,2,2,2,3,4,2,2,3,2,3,3
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",2,3,3,2,3,2,2,2,2,2,4,2,3,3,4,4,3
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,2,3,1,1,1,3,1,1,1,1,1,1,1,2,2,1
+"Perempuan","18 - 25 tahun","Lainnya","Lainnya","3 - 5 tahun",5,5,5,5,5,3,4,4,2,4,1,5,5,5,4,5,3
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,3,3,2,3,3,2,1,2,2,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,3,4,4,2,4,2,2,3,3,3,3,3,2,2,4
+"Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,4,4,2,3,5,2,2,2,3,5,2,4,3,3,3,4
+"Laki-laki","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,4,2,4,5,2,2,3,3,3,2,2,2,3,3,3,3
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Lebih dari 5 tahun",1,1,5,1,1,1,5,1,2,2,1,1,1,1,1,1,1
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,4,2,2,2,2,2,4,4,2,4,4,4,4,2
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","Kurang dari 6 bulan",4,2,5,2,1,2,3,1,2,5,4,4,2,3,4,4,2
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,4,5,4,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",2,3,4,4,5,4,2,1,3,4,3,3,2,4,4,4,4
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,3,3,3,3,2,2,2,2,3,2,3,3,3,3,2
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","3 - 5 tahun",4,4,2,1,3,3,1,2,5,3,3,2,3,2,3,2,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,4,4,4,3,3,1,1,3,4,4,3,3,4,3
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Lainnya","Lebih dari 5 tahun",4,4,4,2,2,2,2,2,4,2,2,2,3,2,2,4,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,2,4,2,2,2,3,2,4,4,3,2,2,2,2,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",2,2,5,3,2,2,1,2,1,1,1,2,1,3,2,3,1
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",4,2,4,5,4,1,2,2,2,3,3,1,2,2,3,2,2
+"Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Kurang dari 6 bulan",3,3,2,1,4,2,2,2,1,3,3,2,2,2,2,2,2
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",4,3,5,5,5,5,4,1,2,2,5,1,1,1,1,1,1
+"Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",3,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,1,4,1,1,1,3,1,2,3,2,2,2,1,3,2,3
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,3,2,4,4,4,4,2,2,3,4,4,4,2,2,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Lainnya","3 - 5 tahun",5,3,3,3,3,5,1,1,1,3,4,3,3,5,3,3,3
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,4,3,2,3,2,1,2,2,3,2,3,4,3,4,3,3
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",2,2,5,1,2,1,1,1,1,1,4,1,1,1,1,3,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,3,4,2,2,2,4,1,3,2,4,2,2,4,2,3,2
+"Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,4,4,5,5,4,3,2,2,3,3,3,4,3,3,4,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,3,5,1,3,4,4,2,5,3,3,4,4,2,2,2,3
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,2,2,3,2,2,2,2,2,2,2,2,2,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,2,3,3,3,2,3,1,3,2,2,1,1,1,2,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,3,4,1,2,2,2,2,1,2,2,3,2,2,2,2,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,3,5,5,5,3,5,5,3,5,5,5,5,5,5,5,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,3,5,1,4,1,2,1,5,5,5,2,1,4,5,5,2
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Lainnya","Kurang dari 6 bulan",4,3,4,5,3,5,2,4,3,5,5,4,4,4,3,5,5
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,3,5,3,4,4,3,1,2,5,2,3,2,3,3,3,2
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","Kurang dari 6 bulan",5,3,4,4,4,4,4,3,4,4,4,5,4,5,5,4,5
+"Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Tetap","6 bulan - 1 tahun",3,3,2,3,1,3,3,2,3,1,3,1,4,1,3,1,3
+"Perempuan","18 - 25 tahun","Industri Kreatif & Media","Lainnya","1 - 3 tahun",3,5,4,5,3,1,5,2,1,4,5,1,3,5,5,5,1
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","Kurang dari 6 bulan",5,3,2,4,2,2,3,3,3,1,4,3,2,4,5,5,3
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,3,4,5,3,2,2,3,2,2,4,4,5,2,3,3,3
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","3 - 5 tahun",5,5,5,5,5,5,4,5,5,5,4,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,4,5,5,2,2,1,1,1,2,2,2,2,3,2,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,3,4,2,2,1,4,2,1,2,1,1,1,2,1,1,1
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,3,3,4,5,4,3,2,4,5,5,2,5,5,5,5,3
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",4,4,5,5,5,5,3,3,5,5,5,5,5,5,5,5,4
+"Laki-laki","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",3,3,4,2,5,5,3,2,1,2,2,1,2,2,4,5,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",3,1,4,2,1,4,3,3,1,1,1,2,3,1,2,1,2
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,3,2,3,5,5,5,4,4,4,4,2,3,5,1,2,3
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",5,5,5,4,5,1,4,2,3,5,4,4,5,5,3,2,4
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,4,4,5,5,5,4,5,5,4,5,5,5,5
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",3,4,4,4,4,4,3,3,4,4,5,4,4,5,3,4,4
+"Perempuan","26 - 35 tahun","Industri Kreatif & Media","Karyawan Kontrak","6 bulan - 1 tahun",4,4,5,4,5,5,4,4,4,5,4,5,4,4,5,4,4
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Tetap","6 bulan - 1 tahun",5,2,5,1,1,1,3,1,1,1,4,1,5,3,1,3,5
+"Perempuan","Di atas 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,5,3,4,3,1,1,1,1,1,1,1,3,3,1
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Lainnya","6 bulan - 1 tahun",4,5,5,5,5,5,3,1,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,3,3,5,5,3,3,3,3,3,3,3,3,3,3,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",2,2,4,3,4,2,3,2,2,4,3,2,2,4,4,3,3
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,5,4,3,2,1,2,1,2,4,2,4,4,4,4,2
+"Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",5,5,4,5,5,5,5,5,3,5,5,5,5,3,5,5,5
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,3,2,4,2,3,2,3,4,2,1,2,3,2,3,3
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",3,2,4,4,4,2,1,3,2,3,3,2,2,2,2,4,3
+"Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,2,3,2,2,2,3,2,3,3,3,2,2,2,3,3,2
+"Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,2,3,2,2,4,2,3,2,3,5,2,2,2,2,3,3
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,4,4,3,4,2,3,4,3,3,4,4,4,4,3
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,5,1,5,5,3,5,3,3,5,5,3,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,5,5,5,5,2,3,4,5,4,3,3,5,5,5,5
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,4,4,1,5,5,3,3,3,4,4,3,2,3,3,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,4,4,5,2,3,1,1,2,4,3,2,3,5,1,2,2
+"Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,2,5,3,4,5,4,3,5,4,4,5,5,5,3
+"Laki-laki","18 - 25 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,5,5,4,4,5,5,3,5,5,3,5,5,5,4,5,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,4,5,3,3,4,4,3,2,3,4,3,2,2,2,5
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","3 - 5 tahun",4,4,3,5,3,3,3,2,2,3,4,3,3,2,2,3,3
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",4,2,5,5,5,5,5,4,2,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,5,3,4,5,5,2,5,4,4,3,4,4,5,5,3,5
+"Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,4,3,4,3,3,3,3,3,3,3,3,3,4,4
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",4,1,3,4,3,1,3,2,2,3,3,2,2,4,3,3,3
+"Perempuan","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",3,1,4,2,3,4,2,2,2,4,4,3,3,2,3,3,4
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,4,5,4,3,3,2,2,3,4,3,4,4,4,4,4
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",2,5,3,5,5,3,5,2,2,3,2,4,2,3,2,4,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,2,4,2,2,3,4,4,2,4,3,3,4,2,4,4,2
+"Perempuan","26 - 35 tahun","Industri Kreatif & Media","Karyawan Kontrak","1 - 3 tahun",5,5,5,5,2,4,3,3,4,5,5,4,4,3,5,5,5
+"Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,2,2,3,2,2,2,1,1,1,1,1,2,2,3,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,3,2,2,2,2,2,1,3,3,3,2,2,2,3
+"Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",3,1,4,3,4,3,4,3,1,2,5,3,1,2,5,5,3
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,1,2,4,1,2,1,3,1,3,1,2,2,2,3
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,1,4,1,2,1,1,1,1,4,2,2,2,2,2,4,2
+"Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,3,5,2,2,3,1,3,1,2,2,2,2,2,1,1,1
+"Perempuan","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",5,3,1,5,4,1,2,1,1,4,4,2,4,2,2,5,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,3,2,5,4,5,2,5,2,4,5,3,5,2,3,5,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,5,5,5,2,4,4,2,4,5,4,2,4,2,4,5,1
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,4,2,5,5,4,5,5,4,5,5,5,5,5,5,5,5
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,2,2,3,2,1,2,2,2,3,2,2,2,2,3,3,2
+"Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","3 - 5 tahun",3,3,5,5,5,5,3,5,5,5,5,5,5,5,5,5,5
+"Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","3 - 5 tahun",5,5,5,5,5,5,3,4,5,5,5,5,4,5,4,5,5
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,5,5,1,1,1,1,1,1,5,1,1,1,5,5,1
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,4,2,4,1,2,1,1,2,2,2,2,3,3,3,2
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,2,3,3,2,3,3,1,1,1,1,1,1,2,1,3,1
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,5,5,4,5,2,3,3,5,4,4,4,5,4,4,5
+"Perempuan","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,1,1,1,1,1,1,1,4,3,2,2,2,2,4
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",5,4,4,3,1,4,3,5,3,2,1,2,1,2,3,4,2
+"Perempuan","26 - 35 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,3,4,5,2,4,4,2,4,3,4,2,2,2,2,3,2
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","3 - 5 tahun",4,2,2,1,5,2,2,1,1,3,1,3,1,5,1,2,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Kurang dari 6 bulan",1,1,5,1,1,5,1,1,1,1,1,1,1,1,1,1,1
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Lainnya","6 bulan - 1 tahun",4,4,5,2,1,2,3,4,4,4,4,4,2,4,4,5,5
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",5,2,4,5,3,5,5,3,5,4,4,3,3,1,3,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",3,1,3,2,1,2,1,1,1,3,3,1,2,2,4,4,3
+"Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Kontrak","Kurang dari 6 bulan",5,5,4,2,4,4,4,2,2,4,4,4,5,4,5,5,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,2,2,3,2,2,1,2,4,4,4,4,4,4,4,4
+"Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",4,5,4,4,5,4,1,2,3,3,4,3,3,3,4,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,3,4,3,3,1,3,3,3,4,5,3,3,4,3,5,4
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,3,4,2,5,4,3,4,3,4,4,4,4,4,5,4,4
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,3,4,1,3,2,2,2,2,4,2,2,1,3,2,2,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,4,5,3,4,5,5,4,5,5,4,4,5,5,5,4
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",2,1,4,3,1,2,2,1,1,2,2,1,2,2,2,2,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,5,5,3,3,3,4,3,4,3,3,3,3,3,3,3
+"Laki-laki","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,4,5,3,4,5,3,4,4,5,5,4,3,3,4,4,4
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,3,4,3,3,4,4,4,3,3,4,3,4,5,4
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,5,4,2,3,2,4,2,3,2,2,2,3,2,2,2,2
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Kurang dari 6 bulan",5,4,5,5,3,3,3,4,3,4,4,5,4,2,4,4,5
+"Perempuan","36 - 45 tahun","Pelayanan Kesehatan","Karyawan Tetap","Lebih dari 5 tahun",4,5,5,3,4,2,2,2,1,2,2,2,4,2,4,2,2
+"Laki-laki","36 - 45 tahun","Industri Kreatif & Media","Lainnya","Lebih dari 5 tahun",3,2,3,3,3,2,3,3,2,3,3,3,3,3,3,3,2
+"Perempuan","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,5,3,2,5,2,2,3,3,3,3,4,1,4,5,4,5
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,4,2,2,2,3,1,2,2,3,4,4,4,4,4,2
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,4,2,2,1,1,1,1,5,2,2,2,4,2,5,2
+"Laki-laki","36 - 45 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",5,5,4,3,3,3,3,5,3,3,3,3,4,3,3,3,3
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,5,4,1,3,3,2,3,4,5,5,2,5,4,5,4,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,2,4,4,4,4,3,2,4,4,4,4,4,4,4,4,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","6 bulan - 1 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,5,5,5,5,5,5,5,4,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,4,2,2,2,1,2,3,4,2,3,2,2,2,2
+"Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,1,2,2,4,4,4
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",4,3,4,5,4,4,4,2,3,5,3,2,3,3,5,5,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,5,5,1,5,5,3,4,5,4,4,3,4,5,5,5,3
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",3,3,3,5,3,5,5,2,2,5,5,3,5,1,5,4,2
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,5,4,4,2,4,4,3,5,4,3,3,4,2,3,4,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",5,5,3,1,4,4,4,4,3,4,5,4,5,4,3,5,4
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",5,5,4,4,4,2,3,3,3,4,4,3,5,3,4,4,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",5,4,4,5,1,3,2,3,2,4,5,4,4,3,5,4,5
+"Laki-laki","26 - 35 tahun","BUMN / BUMD","Pegawai Negeri Sipil","3 - 5 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,5,5,5,5,4,5,2,5,5,5,5,5,5,5,5,5
+"Laki-laki","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,4,3,4,5,3,2,2,2,5,5,3,4,4,3,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,3,1,1,1,2,1,1,1,1,1,1,1,1,1,1,1
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Lainnya","Lebih dari 5 tahun",5,2,4,2,4,2,4,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,4,5,3,4,5,4,4,3,4,4,4,4,3,4,4,3
+"Perempuan","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,3,3,3,3,5,4,2,2,3,5,2,3,3,5,5,4
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,2,5,1,2,2,4,2,2,3,4,3,4,4,3,4,4
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,2,1,1,1,1,1,1,1,1,1,1,1,1,1,3,1
+"Perempuan","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,3,2,3,1,1,3,2,2,2,3,3,3,1
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",1,1,5,2,2,1,1,1,1,5,1,1,1,5,5,1,1
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,5,1,1,1,1,1,1,1,1,1,1,1,1,1
+"Perempuan","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,2,4,4,4,3,1,2,2,2,2,2,3,3,3,4,3
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","1 - 3 tahun",3,4,3,2,3,4,4,3,2,2,3,2,3,3,4,4,3
+"Perempuan","18 - 25 tahun","Lainnya","Lainnya","1 - 3 tahun",4,5,4,1,5,4,3,1,5,2,2,2,4,5,2,2,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,3,3,4,5,1,3,2,3,1,3,3,3,3,5,3,4
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,1,4,4,3,2,2,2,2,1,2,2,2,2,4,4,3
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","Lebih dari 5 tahun",4,4,3,5,4,4,5,5,2,4,3,4,4,3,5,5,3
+"Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",2,2,3,1,2,2,2,1,2,2,2,2,2,1,2,2,1
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",3,3,4,2,4,2,2,2,1,2,3,1,3,2,2,3,3
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",3,2,2,3,4,4,2,5,2,4,2,2,3,2,2,4,2
+"Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Karyawan Tetap","Lebih dari 5 tahun",5,1,3,5,3,3,4,4,3,5,4,3,4,3,4,4,4
+"Laki-laki","36 - 45 tahun","Pendidikan / Akademisi","Lainnya","Lebih dari 5 tahun",4,4,4,3,4,4,3,1,2,2,3,1,2,3,3,3,2
+"Laki-laki","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","1 - 3 tahun",4,3,4,4,4,4,4,4,3,4,4,4,4,3,4,4,4
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Kontrak","Kurang dari 6 bulan",2,4,3,4,4,4,5,2,3,2,2,2,4,3,4,4,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",2,5,5,1,5,5,5,1,5,5,1,1,1,5,5,1,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",5,5,4,4,5,5,5,5,5,5,4,4,5,5,5,5,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",5,3,5,5,5,5,5,4,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,2,5,2,2,3,1,1,1,1,3,2,1,3,1,3,1
+"Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,2,3,2,2,2,2,2,2,2,2,2,2,2,2
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","3 - 5 tahun",4,3,3,1,3,2,4,1,2,2,4,2,2,4,2,4,2
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,4,4,5,3,4,3,4,5,4,4,5,5,4,5,5,4
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,2,5,3,3,3,3,4,3,3,2,3,4,2,4
+"Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,3,3,1,2,2,2,2,2,2,2,2,2,2
+"Perempuan","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,4,2,3,2,4,2,2,2,2,2,2,3,2,2,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",2,1,3,4,5,1,2,1,3,5,5,2,1,1,1,1,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,1,1,1,1,1,1,1,2,2,3,1,2,2,2,2,2
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",3,2,4,2,2,3,2,1,1,2,2,1,3,2,2,2,1
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,2,4,5,4,4,4,5,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,3,2,4,3,4,3,4,5,4,4,3,4,5,4
+"Laki-laki","18 - 25 tahun","Lainnya","Lainnya","Kurang dari 6 bulan",5,5,4,5,3,3,4,3,3,3,3,3,3,3,3,3,3
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,2,5,2,3,3,4,4,3,3,3,3,3,3,3
+"Perempuan","26 - 35 tahun","Lainnya","Karyawan Kontrak","Kurang dari 6 bulan",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","6 bulan - 1 tahun",4,1,4,4,4,5,2,2,1,4,5,4,4,3,5,5,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Kontrak","Kurang dari 6 bulan",4,5,4,1,4,5,5,4,3,1,5,5,4,2,5,5,4
+"Perempuan","26 - 35 tahun","Lainnya","Karyawan Kontrak","Lebih dari 5 tahun",5,5,5,2,3,2,3,2,1,2,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Lainnya","Karyawan Tetap","3 - 5 tahun",4,1,4,2,2,5,1,1,1,1,1,1,1,2,2,2,2
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",3,2,4,3,4,2,2,2,2,3,3,3,3,3,3,4,4
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",3,4,3,2,3,5,2,3,5,4,3,4,3,3,2,4,5
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",4,4,5,4,4,4,4,4,3,4,4,4,4,4,4,4,4
+"Laki-laki","Di atas 45 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,3,2,1,2,4,1,1,1,1,1,1,1,4,4,1
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,4,4,4,2,4,3,4,3,3,3,4,4,3,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","3 - 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,3,3,4,4,4,2,3,3,2,3,2,2,2,4,4,3
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",2,2,2,4,4,2,2,2,2,2,4,2,1,1,2,3,2
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",5,4,4,4,5,2,2,2,2,2,4,2,2,2,2,2,1
+"Perempuan","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,4,2,3,4,3,2,2,3,3,2,3,4,3,4,2
+"Perempuan","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","3 - 5 tahun",2,4,4,3,3,3,2,2,3,4,3,4,4,2,4,4,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",1,1,5,2,2,1,1,2,1,4,2,1,1,5,2,2,2
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",4,3,3,2,3,2,4,2,4,5,4,2,2,2,4,4,4
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,5,4,2,4,2,4,2,2,2,2,2,2,2
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,5,4,4,4,5,3,3,4,4,5,5,5,3,3,3,3
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",4,2,4,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Lebih dari 5 tahun",5,5,1,5,5,5,5,3,5,5,5,5,5,5,5,5,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",4,4,5,3,4,5,3,5,5,5,4,4,5,5,5,5,3
+"Perempuan","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",1,1,1,1,1,1,3,1,1,1,3,3,3,1,1,3,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,2,4,2,2,1,2,1,1,2,4,2,3,3,2,3,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",3,4,1,5,5,5,2,4,5,5,5,5,5,5,5,5,5
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,2,4,4,2,2,2,2,1,3,2,2,2,2,2,2,2
+"Laki-laki","Di atas 45 tahun","Pendidikan / Akademisi","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,5,4,5,5,5,5,5,5,5,5
+"Perempuan","18 - 25 tahun","Pelayanan Kesehatan","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",4,4,4,2,2,2,3,2,3,5,3,3,5,2,2,3,2
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Karyawan Tetap","Lebih dari 5 tahun",1,2,2,1,2,2,2,2,2,2,1,1,1,1,2,2,2
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,3,3,3,3,2,3,2,2,2,2,2,2,3,3
+"Perempuan","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",2,4,4,1,2,4,2,1,3,4,2,3,2,3,2,2,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",5,4,4,2,5,5,2,5,4,5,5,5,5,2,5,5,4
+"Perempuan","36 - 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",4,1,4,5,2,1,1,2,2,2,2,2,3,2,2,2,2
+"Perempuan","36 - 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Perempuan","18 - 25 tahun","BUMN / BUMD","Karyawan Kontrak","1 - 3 tahun",4,4,4,4,2,2,3,2,2,2,2,3,3,3,4,4,3
+"Perempuan","26 - 35 tahun","BUMN / BUMD","Karyawan Kontrak","6 bulan - 1 tahun",3,2,4,5,4,4,4,5,4,3,3,5,4,4,5,4,4
+"Perempuan","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Laki-laki","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,3,5,1,1,3,1,3,1,5,1,1,1,5,5,5,1
+"Perempuan","Di atas 45 tahun","Lainnya","Karyawan Tetap","Lebih dari 5 tahun",5,1,5,2,3,4,4,2,1,4,2,2,2,3,4,2,2
+"Laki-laki","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","6 bulan - 1 tahun",1,1,5,1,1,5,1,1,1,1,1,3,1,1,1,1,1
+"Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,3,3,3,4,4,3,3,2,3,2,3,2,3,3,2
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","1 - 3 tahun",4,3,4,3,3,3,3,2,3,3,3,2,3,3,3,4,3
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Karyawan Tetap","1 - 3 tahun",4,4,4,4,5,3,3,4,3,4,4,4,4,4,4,4,4
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",5,5,5,2,2,2,1,1,1,1,1,1,2,2,2,2,2
+"Perempuan","Di atas 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,5,5,5,5,2,1,3,1,1,5,1,2,5,3,5,5
+"Perempuan","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","6 bulan - 1 tahun",4,2,3,2,5,4,1,3,2,5,3,5,2,2,2,3,4
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Lainnya","Kurang dari 6 bulan",4,2,4,2,3,3,5,2,3,4,4,2,4,1,4,4,4
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","3 - 5 tahun",3,2,3,4,2,2,2,2,2,2,2,3,3,3,2,3,2
+"Laki-laki","Di atas 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",5,5,5,5,5,5,5,4,5,5,5,4,5,5,5,4,5
+"Laki-laki","18 - 25 tahun","Startup Digital / Teknologi Informasi","Karyawan Kontrak","1 - 3 tahun",1,1,5,5,3,5,5,5,5,5,5,5,3,5,5,5,5
+"Perempuan","26 - 35 tahun","Pelayanan Kesehatan","Pegawai Negeri Sipil","1 - 3 tahun",5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Startup Digital / Teknologi Informasi","Karyawan Tetap","3 - 5 tahun",3,3,4,4,3,3,2,2,2,4,3,3,3,3,3,4,3
+"Laki-laki","36 - 45 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,4,4,3,4,4,4,4,3,4,4,4,4,3
+"Perempuan","18 - 25 tahun","Industri Kreatif & Media","Karyawan Kontrak","6 bulan - 1 tahun",4,2,4,4,3,2,2,2,2,4,4,3,4,3,3,4,3
+"Laki-laki","36 - 45 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","Lebih dari 5 tahun",4,3,3,4,3,3,2,3,3,3,3,3,4,3,3,4,3
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Tetap","1 - 3 tahun",3,3,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3
+"Laki-laki","Di atas 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,4,4,3,4,3,3,3,4,4,3,4,3,4,4,3
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",3,3,4,3,3,3,2,2,2,3,3,3,3,3,3,3,3
+"Perempuan","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","3 - 5 tahun",4,4,4,4,4,5,3,3,2,2,3,4,4,4,4,4,4
+"Laki-laki","26 - 35 tahun","BUMN / BUMD","Karyawan Tetap","1 - 3 tahun",5,4,5,2,5,2,1,2,2,5,5,5,5,5,4,5,5
+"Laki-laki","26 - 35 tahun","Sektor Swasta / Korporasi","Karyawan Tetap","1 - 3 tahun",3,2,5,3,3,2,2,2,2,2,2,2,2,2,2,2,2
+"Perempuan","26 - 35 tahun","Pendidikan / Akademisi","Karyawan Kontrak","3 - 5 tahun",4,2,3,4,4,4,2,2,2,2,4,4,4,2,4,4,4
+"Perempuan","18 - 25 tahun","Sektor Swasta / Korporasi","Karyawan Kontrak","Kurang dari 6 bulan",4,4,3,5,2,4,5,4,2,4,5,4,4,2,4,4,3
+"Laki-laki","36 - 45 tahun","Lainnya","Lainnya","Lebih dari 5 tahun",5,5,1,5,5,5,5,1,1,1,5,5,5,5,5,5,5
+"Laki-laki","26 - 35 tahun","Instansi Pemerintah / Sektor Publik","Pegawai Negeri Sipil","1 - 3 tahun",2,4,5,4,2,2,3,2,2,3,2,2,2,1,2,3,4
+"Laki-laki","18 - 25 tahun","Lainnya","Karyawan Kontrak","6 bulan - 1 tahun",4,3,4,2,2,1,2,2,2,4,4,3,4,5,4,4,3
+"Laki-laki","36 - 45 tahun","BUMN / BUMD","Karyawan Tetap","Lebih dari 5 tahun",4,4,5,3,5,5,1,3,1,5,5,5,5,5,5,5,5
+"Laki-laki","36 - 45 tahun","Industri Kreatif & Media","Karyawan Tetap","Lebih dari 5 tahun",4,2,4,2,1,2,2,2,1,1,2,2,2,2,2,2,2
+"Laki-laki","26 - 35 tahun","Lainnya","Karyawan Tetap","1 - 3 tahun",1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
