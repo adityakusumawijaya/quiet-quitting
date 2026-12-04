@@ -74,6 +74,7 @@ print(data.frame(
 
 # Person fit (UPCM)
 pfit_upcm <- tam.personfit(mod_upcm)
+View(pfit_upcm)
 summary(pfit_upcm[, c("infitPerson", "outfitPerson")])
 
 # Item Information Function
