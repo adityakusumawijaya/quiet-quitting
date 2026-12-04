@@ -51,8 +51,6 @@ summary(mod_mpcm)
 tam.modelfit(mod_mpcm, progress = FALSE)$Q3.matr
 round((tam.modelfit(mod_mpcm, progress = FALSE)$Q3.matr),3)
 
-msq.itemfit(mod_mpcm)
-
 # Model Comparison (UPCM vs MPCM)
 anova(mod_upcm, mod_mpcm)
 
