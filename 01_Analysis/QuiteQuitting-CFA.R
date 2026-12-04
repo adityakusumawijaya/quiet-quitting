@@ -13,14 +13,6 @@ library(ragg)
 library(dplyr)
 library(tibble)
 
-# Load Data
-QQBI <- read.csv("02_Working_Data/QQBI.csv")
-QQBI_items <- QQBI[, paste0("Item.", 1:17)]
-
-Dimensi.1 <- c("Item.1", "Item.4", "Item.8", "Item.11", "Item.13", "Item.16")
-Dimensi.2 <- c("Item.2", "Item.6", "Item.7", "Item.9", "Item.12", "Item.15", "Item.17")
-Dimensi.3 <- c("Item.3", "Item.5", "Item.10", "Item.14")
-
 # Confirmatory Factor Analysis
 # Model 1 (Unidimensional MLM)
 model1 <- "
@@ -28,7 +20,7 @@ model1 <- "
 "
 fit_model1 <- cfa(
   model = model1,
-  data = QQBI,
+  data = QQBI_Items,
   estimator = "MLM",
   std.lv = TRUE
 )
@@ -69,7 +61,7 @@ model1mod <- "
 "
 fit_model1_mod <- cfa(
   model = model1mod,
-  data = QQBI,
+  data = QQBI_Items,
   estimator = "MLM",
   std.lv = TRUE
 )
@@ -100,7 +92,7 @@ model2 <- "
 "
 fit_model2 <- cfa(
   model = model2,
-  data = QQBI,
+  data = QQBI_Items,
   estimator = "MLM",
   std.lv = TRUE
 )
@@ -143,7 +135,7 @@ model3 <- "
 "
 fit_model3 <- cfa(
   model = model3,
-  data = QQBI,
+  data = QQBI_Items,
   estimator = "MLM",
   std.lv = TRUE
 )
