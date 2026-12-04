@@ -22,6 +22,7 @@ summary(mod_upcm)
 
 # Local Independence (Q3)
 tam.modelfit(mod_upcm, progress = FALSE)$Q3.matr
+round((tam.modelfit(mod_upcm, progress = FALSE)$Q3.matr),3)
 
 # Unidimensionality
 res_upcm <- IRT.residuals(mod_upcm)
@@ -33,10 +34,10 @@ pca_res <- psych::principal(
   rotate   = "none"
 )
 
-# Lihat Eigenvalue Kontras ke-1 s.d. ke-5 (Kriteria baku: Kontras ke-1 < 2.00)
+# Lihat Eigenvalue Kontras ke-1 s.d. ke-5
 round(pca_res$values[1:5], 3)
 
-# Lihat loading butir pada Kontras ke-1 & ke-2 (cek klaster polarisasi + vs -)
+# Lihat loading
 print(round(pca_res$loadings[, 1:2], 3))
 
 # Item difficulty and thresholds (UPCM)

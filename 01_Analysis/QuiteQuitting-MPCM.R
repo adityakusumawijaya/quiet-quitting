@@ -47,6 +47,10 @@ mod_mpcm <- tam.mml(
 )
 summary(mod_mpcm)
 
+# Local Independence (Q3)
+tam.modelfit(mod_mpcm, progress = FALSE)$Q3.matr
+round((tam.modelfit(mod_mpcm, progress = FALSE)$Q3.matr),3)
+
 msq.itemfit(mod_mpcm)
 
 # Model Comparison (UPCM vs MPCM)
