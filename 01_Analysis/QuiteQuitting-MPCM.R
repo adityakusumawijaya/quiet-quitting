@@ -34,15 +34,8 @@ Q_Matrix <- matrix(c(
 ),
 nrow = 17, ncol = 3, byrow = TRUE)
 
-rownames(Q_Matrix) <- colnames(QQBI_items)
+rownames(Q_Matrix) <- colnames(QQBI_Items)
 colnames(Q_Matrix) <- c("D1_Pembatasan", "D2_Pelepasan", "D3_Imbalan")
-
-# Estimate Unidimensional
-mod_upcm <- tam.mml(
-  resp = QQBI_0,
-  irtmodel = "PCM",
-  verbose = FALSE
-)
 
 # Estimate Multidimensional Partial Credit Model (MPCM)
 mod_mpcm <- tam.mml(
@@ -123,3 +116,22 @@ png("03_Visuals/QQBI-WrightMap-Multidimensional_Aligned.png",
     res = 300)
 IRT.WrightMap(mod_mpcm_aligned)
 dev.off()
+
+eap_raw <- mod_mpcm_aligned$person
+
+eap_scores_df <- data.frame(
+  EAP_D1_Pembatasan = eap_raw$EAP.Dim1,
+  SE_D1_Pembatasan  = eap_raw$SD.EAP.Dim1,
+  EAP_D2_Pelepasan  = eap_raw$EAP.Dim2,
+  SE_D2_Pelepasan   = eap_raw$SD.EAP.Dim2,
+  EAP_D3_Imbalan    = eap_raw$EAP.Dim3,
+  SE_D3_Imbalan     = eap_raw$SD.EAP.Dim3
+)
+
+# Combine with original item dataset (QQBI_Items)
+QQBI_with_EAP <- cbind(QQBI_Items, eap_scores_df)
+
+# Save to CSV
+write.csv(QQBI_with_EAP, 
+          "04_Drafts&Outputs/QQBI_EAP_Scores_MPCM_Aligned.csv", 
+          row.names = FALSE)
