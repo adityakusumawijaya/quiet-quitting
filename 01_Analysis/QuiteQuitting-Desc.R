@@ -1,15 +1,17 @@
 # Analysis: Demographic and Item Descriptive Statistics (QQB-I)
 # Data: QQBI.csv (N = 407, k = 17, 3 Dimensions)
-# Packages: psych
 
 # Working Directory
 getwd()
 
 # Packages
 library(psych)
+library(readr)
 
 # Load Data
-QQBI <- read.csv("02_Working_Data/QQBI.csv")
+QQBI <- read_delim("02_Working_Data/QQBI.csv", 
+                   delim = ";", escape_double = FALSE, trim_ws = TRUE)
+View(QQBI)
 
 # Demographic Descriptive
 # Gender/Jenis Kelamin
@@ -31,7 +33,7 @@ Tabel.Rentang.Usia <- data.frame(
 print(Tabel.Rentang.Usia)
 
 # Sector/Sektor Industri
-Sektor.Industri <- table(QQBI$Sektor.Industri...Lapangan.Usaha)
+Sektor.Industri <- table(QQBI$Sektor.Industri)
 Tabel.Sektor.Industri <- data.frame(
   SektorIndustri = names(Sektor.Industri),
   n = as.integer(Sektor.Industri),
@@ -49,7 +51,7 @@ Tabel.Status.Kepegawaian <- data.frame(
 print(Tabel.Status.Kepegawaian)
 
 # Tenure/Masa Kerja
-Masa.Kerja <- table(QQBI$Masa.Kerja.di.Perusahaan.Instansi.Saat.Ini)
+Masa.Kerja <- table(QQBI$Masa.Kerja)
 Tabel.Masa.Kerja <- data.frame(
   MasaKerja = names(Masa.Kerja),
   n = as.integer(Masa.Kerja),
@@ -58,7 +60,8 @@ Tabel.Masa.Kerja <- data.frame(
 print(Tabel.Masa.Kerja)
 
 # Select Item Columns (Item.1 - Item.17)
-QQBI_items <- QQBI[, paste0("Item.", 1:17)]
+QQBI_Items <- QQBI[ ,6:22]
+colnames(QQBI_Items) <- paste0("Item.", 1:17)
 
 Dimensi.1 <- c("Item.1", "Item.4", "Item.8", "Item.11", "Item.13", "Item.16")
 Dimensi.2 <- c("Item.2", "Item.6", "Item.7", "Item.9", "Item.12", "Item.15", "Item.17")
@@ -69,7 +72,6 @@ total_score <- rowSums(QQBI_items)
 rit <- sapply(1:ncol(QQBI_items), function(i) cor(QQBI_items[, i], total_score - QQBI_items[, i]))
 
 desc_table <- data.frame(
-  Item = colnames(QQBI_items),
   Mean = round(colMeans(QQBI_items), 3),
   SD = round(apply(QQBI_items, 2, sd), 3),
   Median = apply(QQBI_items, 2, median),
@@ -82,9 +84,9 @@ desc_table <- data.frame(
 print(desc_table)
 
 # Composite and Dimension Scores
-d1_score <- rowSums(QQBI[, Dimensi.1])
-d2_score <- rowSums(QQBI[, Dimensi.2])
-d3_score <- rowSums(QQBI[, Dimensi.3])
+d1_score <- rowSums(QQBI_Items[, Dimensi.1])
+d2_score <- rowSums(QQBI_Items[, Dimensi.2])
+d3_score <- rowSums(QQBI_Items[, Dimensi.3])
 
 summary_scores <- data.frame(
   Scale = c("D1 (Pembatasan Peran)", "D2 (Pelepasan Keterikatan)", "D3 (Ketidaksepadanan)", "Total Scale"),
@@ -98,5 +100,3 @@ summary_scores <- data.frame(
 )
 print(summary_scores)
 
-# Multivariate Normality (Mardia Test)
-psych::mardia(QQBI_items, plot = FALSE)
