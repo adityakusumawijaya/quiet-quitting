@@ -34,6 +34,9 @@ pca_res <- psych::principal(
   rotate   = "none"
 )
 
+psych::scree(res_upcm, 
+             factors = FALSE)
+
 # Lihat Eigenvalue Kontras ke-1 s.d. ke-5
 round(pca_res$values[1:5], 3)
 
@@ -173,6 +176,14 @@ dev.off()
 
 # Test Information Function
 info_upcm <- IRT.informationCurves(mod_upcm, theta = seq(-4, 4, length = 201))
+
+idx_max <- which.max(info_upcm$test_info_curve)
+
+data.frame(
+  Theta_Optimal = info_upcm$theta[idx_max, 1],
+  Max_TIF       = round(info_upcm$test_info_curve[idx_max], 3),
+  Min_SEM       = round(info_upcm$se_curve[idx_max], 3)
+)
 
 # Diagnostic plots
 png("03_Visuals/QQBI-WrightMap-Unidimensional.png",
