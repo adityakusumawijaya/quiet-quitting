@@ -7,15 +7,10 @@ getwd()
 # Packages
 library(ragg)
 
-# Load Data
-QQBI <- read.csv("02_Working_Data/QQBI.csv")
-QQBI_items <- QQBI[, paste0("Item.", 1:17)]
-
 # Norm Metric Labels
 Norm.Metrics <- c(
   "Z-Score"                 = "Z",
   "T-Score (50,10)"         = "T",
-  "IQ Metric (100,15)"      = "IQ",
   "CEEB (500,100)"          = "CEEB",
   "Standard Score (100,10)" = "Standard",
   "Scaled Score (10,3)"     = "Scaled",
@@ -25,14 +20,14 @@ Norm.Metrics <- c(
 )
 
 # Empirical Total Score Parameters
-Total.Score <- rowSums(QQBI_items)
+Total.Score <- rowSums(QQBI_Items)
 M_Total <- mean(Total.Score)
 SD_Total <- sd(Total.Score)
 N_Resp <- length(Total.Score)
 
 Parameter.Norma <- data.frame(
   N = N_Resp,
-  Items = ncol(QQBI_items),
+  Items = ncol(QQBI_Items),
   Theoretical_Min = 17,
   Theoretical_Max = 85,
   Observed_Min = min(Total.Score),
@@ -66,7 +61,6 @@ compute_norm_scores <- function(raw_x, mean_ref, sd_ref, obs_scores) {
     Total_Score    = as.integer(raw_x),
     Z              = round(z, 3),
     T              = round(50 + 10 * z, 2),
-    IQ             = round(100 + 15 * z, 1),
     CEEB           = round_half_up(500 + 100 * z),
     Standard       = round(100 + 10 * z, 2),
     Scaled         = pmin(19L, pmax(1L, round_half_up(10 + 3 * z))),
@@ -88,7 +82,7 @@ print(Tabel.Konversi.Norma, row.names = FALSE)
 # Respondent-Level Normed Scores (N = 407)
 Tabel.Norma.Responden <- cbind(
   ID = seq_len(N_Resp),
-  QQBI[, 1:5],
+  QQBI_Items[, 1:5],
   compute_norm_scores(Total.Score, M_Total, SD_Total, Total.Score)
 )
 print(head(Tabel.Norma.Responden, 15), row.names = FALSE)
@@ -180,7 +174,6 @@ plot_norm_continuum <- function(mean_ref, sd_ref) {
     "Total Score:"             = sprintf("%.1f", mean_ref + z_pts * sd_ref),
     "Z-Score:"                 = c("-3", "-2", "-1", "0", "+1", "+2", "+3"),
     "T-Score (50,10):"         = as.character(50 + 10 * z_pts),
-    "IQ Metric (100,15):"      = as.character(100 + 15 * z_pts),
     "CEEB (500,100):"          = as.character(500 + 100 * z_pts),
     "Standard Score (100,10):" = as.character(100 + 10 * z_pts),
     "Scaled Score (10,3):"     = as.character(10 + 3 * z_pts),

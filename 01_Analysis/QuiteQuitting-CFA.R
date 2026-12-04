@@ -170,16 +170,16 @@ dev.off()
 reliability_table <- data.frame(
   Scale = c("Total (Model 1)", "D1 (Pembatasan Peran)", "D2 (Pelepasan Keterikatan)", "D3 (Ketidaksepadanan)"),
   Alpha = round(c(
-    psych::alpha(QQBI_items)$total$raw_alpha,
-    psych::alpha(QQBI[, Dimensi.1])$total$raw_alpha,
-    psych::alpha(QQBI[, Dimensi.2])$total$raw_alpha,
-    psych::alpha(QQBI[, Dimensi.3])$total$raw_alpha
+    psych::alpha(QQBI_Items)$total$raw_alpha,
+    psych::alpha(QQBI_Items[, Dimensi.1])$total$raw_alpha,
+    psych::alpha(QQBI_Items[, Dimensi.2])$total$raw_alpha,
+    psych::alpha(QQBI_Items[, Dimensi.3])$total$raw_alpha
   ), 3),
   Omega_CR = round(c(as.numeric(compRelSEM(fit_model1)), as.numeric(compRelSEM(fit_model2))), 3)
 )
 print(reliability_table)
 
-# Reliability (Omega / CR
+# Reliability (Omega / CR)
 reliability_model3 <- data.frame(
   Scale = c("D1 (Excl. Item.1)", "D2 (Excl. Item.15)", "D3 (Ketidaksepadanan)"),
   Omega_CR = round(as.numeric(compRelSEM(fit_model3)), 3)

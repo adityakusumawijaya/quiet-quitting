@@ -9,16 +9,8 @@ library(TAM)
 library(scaleAlign)
 library(WrightMap)
 
-# Load Data
-QQBI <- read.csv("02_Working_Data/QQBI.csv")
-QQBI_items <- QQBI[, paste0("Item.", 1:17)]
-
-Dimensi.1 <- c("Item.1", "Item.4", "Item.8", "Item.11", "Item.13", "Item.16")
-Dimensi.2 <- c("Item.2", "Item.6", "Item.7", "Item.9", "Item.12", "Item.15", "Item.17")
-Dimensi.3 <- c("Item.3", "Item.5", "Item.10", "Item.14")
-
 # Prepare 0-Indexed Data for TAM
-QQBI_0 <- QQBI_items - 1
+QQBI_0 <- QQBI_Items - 1
 
 # Q-Matrix for Multidimensional IRT
 Q_Matrix <- matrix(c(
@@ -125,7 +117,7 @@ print(data.frame(
 ))
 
 # Diagnostic plots
-png("03_Visuals/QuietQuitting-WrightMap-Multidimensional_Aligned.png",
+png("03_Visuals/QQBI-WrightMap-Multidimensional_Aligned.png",
     width = 3840,
     height = 2160,
     res = 300)

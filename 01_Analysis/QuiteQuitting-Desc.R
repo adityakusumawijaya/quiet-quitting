@@ -67,6 +67,8 @@ Dimensi.1 <- c("Item.1", "Item.4", "Item.8", "Item.11", "Item.13", "Item.16")
 Dimensi.2 <- c("Item.2", "Item.6", "Item.7", "Item.9", "Item.12", "Item.15", "Item.17")
 Dimensi.3 <- c("Item.3", "Item.5", "Item.10", "Item.14")
 
+# Write CSV
+
 # Item Descriptive Statistics
 total_score <- rowSums(QQBI_items)
 rit <- sapply(1:ncol(QQBI_items), function(i) cor(QQBI_items[, i], total_score - QQBI_items[, i]))
