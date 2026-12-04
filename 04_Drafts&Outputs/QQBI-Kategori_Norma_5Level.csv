@@ -1,0 +1,6 @@
+"Kategori","Kriteria_Z","Rentang_Skor_Teoretis","Rentang_Skor_Bulat","n","Persentase"
+"Sangat Rendah","Z <= -1.5","X <= 31.57","17 - 31",24,5.9
+"Rendah","-1.5 < Z <= -0.5","31.57 < X <= 46.85","32 - 46",106,26.04
+"Sedang","-0.5 < Z <= +0.5","46.85 < X <= 62.13","47 - 62",151,37.1
+"Tinggi","+0.5 < Z <= +1.5","62.13 < X <= 77.41","63 - 77",89,21.87
+"Sangat Tinggi","Z > +1.5","X > 77.41","78 - 85",37,9.09
