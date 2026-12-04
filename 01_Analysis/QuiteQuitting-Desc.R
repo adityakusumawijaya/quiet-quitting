@@ -12,6 +12,7 @@ library(readr)
 QQBI <- read_delim("02_Working_Data/QQBI.csv", 
                    delim = ";", escape_double = FALSE, trim_ws = TRUE)
 View(QQBI)
+colnames(QQBI)[6:22] <- paste0("Item.", 1:17)
 
 # Demographic Descriptive
 # Gender/Jenis Kelamin

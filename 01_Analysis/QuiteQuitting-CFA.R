@@ -220,3 +220,19 @@ tabel_perbandingan <- bind_rows(
 
 print(tabel_perbandingan, width = Inf)
 
+# Factor Scores
+factor_scores <- lavPredict(fit_model3, type = "lv", method = "regression")
+
+factor_scores_df <- as.data.frame(factor_scores) %>%
+  rename(
+    FS_D1_PembatasanPeran = D1,
+    FS_D2_PelepasanKeterikatan = D2,
+    FS_D3_Ketidaksepadanan = D3
+  )
+
+QQBI_with_scores <- bind_cols(QQBI_Items, factor_scores_df)
+
+write.csv(QQBI_with_scores, 
+          "04_Drafts&Outputs/QQBI_Factor_Scores_Model3.csv", 
+          row.names = FALSE)
+
