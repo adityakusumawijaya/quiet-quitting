@@ -139,3 +139,109 @@ QQBI_with_EAP <- cbind(QQBI_Items, eap_scores_df)
 write.csv(QQBI_with_EAP, 
           "04_Drafts&Outputs/QQBI_EAP_Scores_MPCM_Aligned.csv", 
           row.names = FALSE)
+
+# Palet 17 warna kontras tinggi
+cols_17 <- grDevices::hcl.colors(nrow(iif_mat), palette = "Dark 3")
+
+png("03_Visuals/QQBI-IIF-UPCM.png",
+    width = 3840,
+    height = 2160,
+    res = 300)
+par(mar = c(5, 5, 4, 10), xpd = TRUE) # Margin kanan diperlebar untuk legenda
+
+matplot(
+  x = theta_grid,
+  y = t(iif_mat), # Transpose agar menjadi 201 x 17
+  type = "l",
+  lty = rep(1:3, length.out = nrow(iif_mat)),
+  lwd = 2.2,
+  col = cols_17,
+  main = "Item Information Functions (IIF) - UPCM QQBI",
+  xlab = expression(paste("Trait Laten (", theta, ")")),
+  ylab = "Item Information",
+  las = 1
+)
+
+# Tandai butir dengan informasi puncak tertinggi di konsol
+peak_iif <- apply(iif_mat, 1, max)
+peak_theta <- theta_grid[apply(iif_mat, 1, which.max)]
+print(data.frame(
+  Item = rownames(iif_mat),
+  Peak_Info = round(peak_iif, 3),
+  Peak_Theta = round(peak_theta, 2)
+))
+
+legend("topright",
+       inset = c(-0.18, 0),
+       legend = rownames(iif_mat),
+       col = cols_17,
+       lty = rep(1:3, length.out = nrow(iif_mat)),
+       lwd = 2,
+       cex = 0.85,
+       bty = "n",
+       title = "Butir")
+dev.off()
+
+# Ekstrak probabilitas respons kategori langsung dari mod_upcm
+irf_upcm   <- IRT.irfprob(mod_upcm)
+theta_irf  <- as.numeric(attr(irf_upcm, "theta")) # Mengambil titik theta internal (21 titik)
+
+n_items  <- dim(irf_upcm)[1]
+n_cats   <- dim(irf_upcm)[2]
+cat_cols <- c("#2C3E50", "#2980B9", "#27AE60", "#F39C12", "#C0392B")[1:n_cats]
+
+png("03_Visuals/QQBI-ICC-UPCM.png",
+    width = 4800,
+    height = 3600,
+    res = 300)
+
+par(mfrow = c(4, 5), mar = c(3.2, 3.2, 2.5, 1), oma = c(2, 2, 3, 1))
+
+for (i in 1:n_items) {
+  matplot(
+    x = theta_irf,
+    y = t(irf_upcm[i, , ]),
+    type = "l",
+    lty = 1,
+    lwd = 2,
+    col = cat_cols,
+    xlim = c(-4, 4), # Fokus rentang tampilan di -4 s.d. 4
+    ylim = c(0, 1),
+    main = dimnames(irf_upcm)[[1]][i],
+    xlab = "",
+    ylab = "",
+    las = 1
+  )
+}
+
+# Panel ke-18 khusus untuk legenda kategori
+plot.new()
+legend("center",
+       legend = paste("Kategori", 0:(n_cats - 1)),
+       col = cat_cols,
+       lty = 1,
+       lwd = 2.5,
+       cex = 1.2,
+       bty = "n",
+       title = "Skor Respons")
+
+mtext("Item Characteristic Curves (Category Probabilities) - UPCM QQBI",
+      outer = TRUE, cex = 1.4, font = 2, line = 1)
+mtext(expression(paste("Trait Laten (", theta, ")")),
+      outer = TRUE, side = 1, line = 0.5, cex = 1.1)
+mtext("Probabilitas Respons P(X = k | theta)",
+      outer = TRUE, side = 2, line = 0.5, cex = 1.1)
+
+dev.off()
+
+# Test Information Function
+info_mpcm <- IRT.informationCurves(mod_mpcm, theta = seq(-4, 4, length = 201))
+
+# Item difficulty and thresholds (UPCM)
+ax_mpcm <- as.matrix(mod_mpcm$item[, paste0("AXsi_.Cat", 1:4)])
+tau_mpcm <- t(apply(cbind(0, ax_mpcm), 1, diff))
+colnames(tau_mpcm) <- paste0("tau", 1:4)
+thresh_mpcm <- tam.threshold(mod_mpcm)
+
+print(data.frame(Delta = round(mod_mpcm$item$xsi.item, 3), round(tau_mpcm, 3)))
+print(round(thresh_mpcm, 3))

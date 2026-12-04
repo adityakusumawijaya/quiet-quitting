@@ -44,13 +44,13 @@ round(pca_res$values[1:5], 3)
 print(round(pca_res$loadings[, 1:2], 3))
 
 # Item difficulty and thresholds (UPCM)
-# ax_upcm <- as.matrix(mod_upcm$item[, paste0("AXsi_.Cat", 1:4)])
-# tau_upcm <- t(apply(cbind(0, ax_upcm), 1, diff))
-# colnames(tau_upcm) <- paste0("tau", 1:4)
-# thresh_upcm <- tam.threshold(mod_upcm)
-#
-# print(data.frame(Delta = round(mod_upcm$item$xsi.item, 3), round(tau_upcm, 3)))
-# print(round(thresh_upcm, 3))
+ax_upcm <- as.matrix(mod_upcm$item[, paste0("AXsi_.Cat", 1:4)])
+tau_upcm <- t(apply(cbind(0, ax_upcm), 1, diff))
+colnames(tau_upcm) <- paste0("tau", 1:4)
+thresh_upcm <- tam.threshold(mod_upcm)
+
+print(data.frame(Delta = round(mod_upcm$item$xsi.item, 3), round(tau_upcm, 3)))
+print(round(thresh_upcm, 3))
 
 # Person parameters (UPCM)
 wle_upcm <- tam.wle(mod_upcm, progress = FALSE)
